@@ -12,7 +12,7 @@
 // store: the shop for a product card that sits in a non-store section (Swimwear). whyLabel: replaces 'Why it should work'.
 // price: fill in like '$48'. While null the card shows 'See price at store'.
 window.BF_PICKS = {
- "updated": "November 27, 2026",
+ "updated": "November 28, 2026",
  "stores": [
   {
    "name": "Abercrombie & Fitch",
@@ -694,6 +694,459 @@ window.BF_PICKS = {
    ]
   },
   {
+   "name": "Nordstrom",
+   "picks": [
+    {
+     "id": "p-112555914",
+     "name": "Sam Edelman Stand Collar Wrap Coat",
+     "category": "Outerwear",
+     "type": "eliza",
+     "fit": "It wraps and belts instead of buttoning, so the front sits wherever your bust needs it to, and the belt pulls the waist back in.",
+     "price": null,
+     "priceDate": "Nov 28",
+     "image": "https://n.nordstrommedia.com/it/0c6c2c91-c423-4c2e-a2e6-23bb1006f721.jpeg",
+     "shopmy": "https://go.shopmy.us/p-112555914",
+     "evidence": "few",
+     "headsUp": "It runs slim. One reviewer says to size up if you have a large bust."
+    },
+    {
+     "id": "p-112557200",
+     "name": "Belle & Bloom Moonrise Belted Puffer Jacket",
+     "category": "Outerwear",
+     "type": "eliza",
+     "fit": "Puffers usually hang straight down from your chest, but the tie belt brings this one back in at the waist so you keep your shape.",
+     "price": null,
+     "priceDate": "Nov 28",
+     "image": "https://n.nordstrommedia.com/it/8881bb31-4022-4641-a780-3f1e408b5f6c.jpeg",
+     "shopmy": "https://go.shopmy.us/p-112557200",
+     "evidence": "none"
+    },
+    {
+     "id": "p-112557414",
+     "name": "ASTR the Label Perdita Feather Trim V-Neck Sweater",
+     "category": "Sweater",
+     "type": "eliza",
+     "fit": "A stretchy knit that gives with your bust, and the V-neck keeps a fuller chest from feeling crowded. The feather cuffs make it party-ready.",
+     "price": null,
+     "priceDate": "Nov 28",
+     "image": "https://n.nordstrommedia.com/it/4827c915-5793-471f-a2b9-95d93e3ec71a.jpeg",
+     "shopmy": "https://go.shopmy.us/p-112557414",
+     "evidence": "none"
+    },
+    {
+     "id": "p-112557609",
+     "name": "Open Edit Softluxe Ribbed Waist Cardigan",
+     "category": "Cardigan",
+     "type": "eliza",
+     "fit": "The ribbed waist pulls in under your bust, so it follows your shape instead of hanging straight down from your chest, and the soft knit stretches where you need it.",
+     "price": null,
+     "priceDate": "Nov 28",
+     "image": "https://n.nordstrommedia.com/it/23bc319d-5897-43a9-849a-4219943887c5.jpeg",
+     "shopmy": "https://go.shopmy.us/p-112557609",
+     "evidence": "none"
+    },
+    {
+     "id": "p-112557996",
+     "name": "Reformation Kylen Wrap Knit Top",
+     "category": "Top",
+     "type": "eliza",
+     "fit": "The wrap front lets you decide how much room your bust gets, a bit of spandex keeps the knit stretchy, and the tie belt shapes your waist.",
+     "price": null,
+     "priceDate": "Nov 28",
+     "image": "https://n.nordstrommedia.com/it/0fd9518a-b1e5-4e85-8df9-b7bafeefc120.jpeg",
+     "shopmy": "https://go.shopmy.us/p-112557996",
+     "evidence": "none"
+    },
+    {
+     "id": "p-112558515",
+     "name": "AllSaints Leslie Cowl Neck Long Sleeve Top",
+     "category": "Top",
+     "type": "eliza",
+     "fit": "The draped cowl gives your bust extra fabric to fill instead of pulling tight, and the side drawstrings let you bring the waist in as much as you like.",
+     "price": null,
+     "priceDate": "Nov 28",
+     "image": "https://n.nordstrommedia.com/it/e08c60ef-a4b6-4ce8-8a7d-2fe11e8b9523.jpeg",
+     "shopmy": "https://go.shopmy.us/p-112558515",
+     "evidence": "none"
+    }
+   ]
+  },
+  {
+   "name": "Anthropologie",
+   "picks": [
+    {
+     "id": "p-112563109",
+     "name": "Exquise Tobie Mini Shirtdress",
+     "category": "Dress",
+     "type": "eliza",
+     "fit": "A button-front that bigger-busted reviewers say doesn’t pull or gap, with a little stretch in the fabric and pleats that bring the waist back in.",
+     "price": null,
+     "priceDate": "Nov 28",
+     "image": "https://images.urbndata.com/is/image/Anthropologie/4130942140006_042_b",
+     "shopmy": "https://go.shopmy.us/p-112563109",
+     "evidence": "few"
+    },
+    {
+     "id": "p-112563165",
+     "name": "By Anthropologie Wrap Midi Shirtdress",
+     "category": "Dress",
+     "type": "eliza",
+     "fit": "The wrap tie at the waist does the shaping, so you can size for your bust and cinch in the rest.",
+     "price": null,
+     "priceDate": "Nov 28",
+     "image": "https://images.urbndata.com/is/image/Anthropologie/4130647160356_010_b",
+     "shopmy": "https://go.shopmy.us/p-112563165",
+     "evidence": "none",
+     "headsUp": "The bodice buttons up and the fabric has no stretch, so size for your bust to keep the buttons from gaping."
+    },
+    {
+     "id": "p-112563243",
+     "name": "Rails Tokyo Wool Blend Wrap Jacket",
+     "category": "Outerwear",
+     "type": "eliza",
+     "fit": "A wrap front with a tie belt, so it closes around your bust instead of buttoning across it, then cinches in at the waist.",
+     "price": null,
+     "priceDate": "Nov 28",
+     "image": "https://images.urbndata.com/is/image/Anthropologie/4139206940375_001_b",
+     "shopmy": "https://go.shopmy.us/p-112563243",
+     "evidence": "none"
+    },
+    {
+     "id": "p-112563311",
+     "name": "Tobie Drop-Waist Midi Shirtdress by Exquise",
+     "category": "Dress",
+     "type": "eliza",
+     "fit": "The bodice is relaxed rather than tight, and a little stretch gives the buttons some breathing room before the drop waist.",
+     "price": null,
+     "priceDate": "Nov 28",
+     "image": "https://images.urbndata.com/is/image/Anthropologie/4130942140054_001_b2",
+     "shopmy": "https://go.shopmy.us/p-112563311",
+     "evidence": "none",
+     "headsUp": "Button front, so size for your bust."
+    }
+   ]
+  },
+  {
+   "name": "Edikted",
+   "picks": [
+    {
+     "id": "p-112578959",
+     "name": "Carinne Ruched Peplum Mini Dress",
+     "category": "Dress",
+     "type": "eliza",
+     "fit": "The ruched bodice has extra fabric for your bust, the adjustable straps let you set where it sits, and stitching under the bust plus the peplum mark out your waist.",
+     "price": null,
+     "priceDate": "Nov 28",
+     "image": "https://cdn.shopify.com/s/files/1/0467/4148/7783/files/d_6b95d394-3a0c-4fd1-8063-69429ba02ea5.png?v=1773675295&width=1200",
+     "shopmy": "https://go.shopmy.us/p-112578959",
+     "evidence": "none",
+     "headsUp": "Thin straps, so your bra straps may peek out. A convertible or low-profile bra helps."
+    },
+    {
+     "id": "p-112579058",
+     "name": "Caisyn Striped Ribbed Knit Mini Dress",
+     "category": "Dress",
+     "type": "eliza",
+     "fit": "A stretchy rib knit that’s fitted through the bodice and flares at the hem, so it hugs your shape instead of hanging off your bust.",
+     "price": null,
+     "priceDate": "Nov 28",
+     "image": "https://cdn.shopify.com/s/files/1/0467/4148/7783/files/Edikted_lookbook_01_14_202624540copy_853fdde2-e513-44ba-a8b9-ec4612a3cc22.jpg?v=1769723568&width=1200",
+     "shopmy": "https://go.shopmy.us/p-112579058",
+     "evidence": "none"
+    },
+    {
+     "id": "p-112579118",
+     "name": "Jonah Long Sleeve V Neck Bodysuit",
+     "category": "Bodysuit",
+     "type": "eliza",
+     "fit": "Ruching down the center gives your bust a little extra room, and the stretchy fabric and V-neck keep it comfortable across your chest.",
+     "price": null,
+     "priceDate": "Nov 28",
+     "image": "https://cdn.shopify.com/s/files/1/0467/4148/7783/files/Edikted_Lookbook_01_15_2025148740.jpg?v=1762186431&width=1200",
+     "shopmy": "https://go.shopmy.us/p-112579118",
+     "evidence": "none"
+    },
+    {
+     "id": "p-112579193",
+     "name": "Iria V Neck Wrapped Top",
+     "category": "Top",
+     "type": "eliza",
+     "fit": "The wrap-look front and gathered side add room at the bust, and the stretch fabric moves with you.",
+     "price": null,
+     "priceDate": "Nov 28",
+     "image": "https://cdn.shopify.com/s/files/1/0467/4148/7783/files/Edikted_lookbook_01_06_20269039copy.jpg?v=1769344331&width=1200",
+     "shopmy": "https://go.shopmy.us/p-112579193",
+     "evidence": "none"
+    },
+    {
+     "id": "p-112579262",
+     "name": "Malenna Wrap Top",
+     "category": "Top",
+     "type": "eliza",
+     "fit": "A true wrap that ties, so you choose how snug it sits across your bust and waist, in a stretchy fabric.",
+     "price": null,
+     "priceDate": "Nov 28",
+     "image": "https://cdn.shopify.com/s/files/1/0467/4148/7783/files/52.jpg?v=1763129770&width=1200",
+     "shopmy": "https://go.shopmy.us/p-112579262",
+     "evidence": "none",
+     "headsUp": "The V is deep, so a plunge bra keeps your bra out of sight."
+    },
+    {
+     "id": "p-112579325",
+     "name": "Aila Wrap Top",
+     "category": "Top",
+     "type": "eliza",
+     "fit": "Wrap it as loose or as fitted as you like through the bust, then tie it at the side to pull in the waist.",
+     "price": null,
+     "priceDate": "Nov 28",
+     "image": "https://cdn.shopify.com/s/files/1/0467/4148/7783/files/Edikted_Lookbook_12_05_2024132007.jpg?v=1762186251&width=1200",
+     "shopmy": "https://go.shopmy.us/p-112579325",
+     "evidence": "none",
+     "headsUp": "Deep V-neck: a plunge bra works best underneath."
+    }
+   ]
+  },
+  {
+   "name": "Macy's",
+   "picks": [
+    {
+     "id": "p-112558783",
+     "name": "Lauren Ralph Lauren Velvet Satin-Trim Faux-Wrap Dress",
+     "category": "Dress",
+     "type": "eliza",
+     "fit": "Darts shape the bodice around your bust, and the gathered pleats at the waist keep the fitted sheath from losing your shape underneath.",
+     "price": null,
+     "priceDate": "Nov 28",
+     "image": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/39337618_fpx.tif?$filterlrg$&wid=327",
+     "shopmy": "https://go.shopmy.us/p-112558783",
+     "evidence": "none"
+    },
+    {
+     "id": "p-112558903",
+     "name": "Edikted Lillia V Neck Wrap Sweater",
+     "category": "Sweater",
+     "type": "eliza",
+     "fit": "A stretchy knit wrap that ties at the back, so it follows your curves instead of hanging off your bust, with a V-neck that leaves your chest room.",
+     "price": null,
+     "priceDate": "Nov 28",
+     "image": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/35121692_fpx.tif?$filterlrg$&wid=327",
+     "shopmy": "https://go.shopmy.us/p-112558903",
+     "evidence": "none"
+    }
+   ],
+   "showFrom": "2026-11-29T15:00:00Z"
+  },
+  {
+   "name": "Bloomingdale's",
+   "picks": [
+    {
+     "id": "p-112560262",
+     "name": "WAYF Selene Ruched Long Sleeve Dress",
+     "category": "Dress",
+     "type": "eliza",
+     "fit": "Ruching across the top gives your bust extra fabric to fill, and plenty of stretch lets the dress move with you.",
+     "price": null,
+     "priceDate": "Nov 28",
+     "image": "https://images.bloomingdalesassets.com/is/image/BLM/products/1/optimized/16325871_fpx.tif?$filterlrg$&wid=327",
+     "shopmy": "https://go.shopmy.us/p-112560262",
+     "evidence": "none",
+     "headsUp": "It’s slim-fitted at the bust with a high neck, so size for your bust."
+    }
+   ],
+   "showFrom": "2026-11-29T15:00:00Z"
+  },
+  {
+   "name": "Revolve",
+   "picks": [
+    {
+     "id": "p-112560761",
+     "name": "Show Me Your Mumu Whitney Wrap Mini Dress",
+     "category": "Dress",
+     "type": "eliza",
+     "fit": "A real wrap that ties, so you can open or close the neckline to suit your bust, and the shaped bodice flares out into the skirt.",
+     "price": null,
+     "priceDate": "Nov 28",
+     "image": "https://is8.revolveassets.com/images/p4/n/c/SHOW-WD912_V1.jpg",
+     "shopmy": "https://go.shopmy.us/p-112560761",
+     "evidence": "few",
+     "headsUp": "One reviewer says it runs a little small and isn’t large-chest friendly."
+    },
+    {
+     "id": "p-112560866",
+     "name": "Bardot Liyana Ruched Mesh Dress",
+     "category": "Dress",
+     "type": "eliza",
+     "fit": "Ruching front and back plus a stretchy mesh make room for your bust while keeping the dress fitted.",
+     "price": null,
+     "priceDate": "Nov 28",
+     "image": "https://is8.revolveassets.com/images/p4/n/c/BARD-WD858_V1.jpg",
+     "shopmy": "https://go.shopmy.us/p-112560866",
+     "evidence": "none"
+    }
+   ],
+   "showFrom": "2026-11-29T15:00:00Z"
+  },
+  {
+   "name": "Old Navy",
+   "picks": [
+    {
+     "id": "p-112563543",
+     "name": "Long-Sleeve Twist-Front Ruched Midi Dress",
+     "category": "Dress",
+     "type": "eliza",
+     "fit": "The twist at the neckline and ruching at the sides add room for your bust, and the stretchy fabric keeps it fitted without pulling.",
+     "price": null,
+     "priceDate": "Nov 28",
+     "image": "https://oldnavy.gap.com/webcontent/0064/029/785/cn64029785.jpg",
+     "shopmy": "https://go.shopmy.us/p-112563543",
+     "evidence": "none"
+    },
+    {
+     "id": "p-112563576",
+     "name": "SoSoft Ribbed V-Neck Sweater",
+     "category": "Sweater",
+     "type": "eliza",
+     "fit": "Soft and stretchy, with a V-neck that works with most bras and gives your chest a little breathing room.",
+     "price": null,
+     "priceDate": "Nov 28",
+     "image": "https://oldnavy.gap.com/webcontent/0063/775/249/cn63775249.jpg",
+     "shopmy": "https://go.shopmy.us/p-112563576",
+     "evidence": "none"
+    },
+    {
+     "id": "p-112563626",
+     "name": "Off-The-Shoulder Long-Sleeve Fitted Top",
+     "category": "Top",
+     "type": "eliza",
+     "fit": "The stretchy neckline sits where you put it, and the fitted knit shows your shape instead of falling straight from your bust.",
+     "price": null,
+     "priceDate": "Nov 28",
+     "image": "https://oldnavy.gap.com/webcontent/0063/531/166/cn63531166.jpg",
+     "shopmy": "https://go.shopmy.us/p-112563626",
+     "evidence": "few",
+     "headsUp": "Off the shoulder, so you’ll need a strapless bra. Bigger-chested reviewers are mixed: one says to size up, another wasn’t a fan."
+    }
+   ],
+   "showFrom": "2026-11-29T15:00:00Z"
+  },
+  {
+   "name": "Gap",
+   "picks": [
+    {
+     "id": "p-112566697",
+     "name": "CashSoft Oversized V-Neck Sweater",
+     "category": "Sweater",
+     "type": "eliza",
+     "fit": "Roomy without the tent effect: the slightly cropped length stops before it can hang straight down from your bust, and the V-neck breaks up all that knit.",
+     "price": null,
+     "priceDate": "Nov 28",
+     "image": "https://www.gap.com/webcontent/0063/450/371/cn63450371.jpg",
+     "shopmy": "https://go.shopmy.us/p-112566697",
+     "evidence": "none"
+    }
+   ],
+   "showFrom": "2026-11-29T15:00:00Z"
+  },
+  {
+   "name": "Banana Republic",
+   "picks": [
+    {
+     "id": "p-112566775",
+     "name": "Larkspur Cotton-Silk V-Neck Sweater",
+     "category": "Sweater",
+     "type": "eliza",
+     "fit": "A soft knit that stretches over your bust, in a not-too-tight fit with a V-neck that suits most bras.",
+     "price": null,
+     "priceDate": "Nov 28",
+     "image": "https://bananarepublic.gap.com/webcontent/0061/429/337/cn61429337.jpg",
+     "shopmy": "https://go.shopmy.us/p-112566775",
+     "evidence": "none"
+    }
+   ],
+   "showFrom": "2026-11-29T15:00:00Z"
+  },
+  {
+   "name": "Athleta",
+   "picks": [
+    {
+     "id": "p-112566945",
+     "name": "In the Clouds Jacket",
+     "category": "Outerwear",
+     "type": "eliza",
+     "fit": "Oversized and extra roomy, so there’s plenty of space through the chest. A reviewer with a large bust calls it comfortable and roomy.",
+     "price": null,
+     "priceDate": "Nov 28",
+     "image": "https://athleta.gap.com/webcontent/0063/554/485/cn63554485.jpg",
+     "shopmy": "https://go.shopmy.us/p-112566945",
+     "evidence": "few"
+    },
+    {
+     "id": "p-112567016",
+     "name": "Move With Ease One Shoulder Tee",
+     "category": "Top",
+     "type": "eliza",
+     "fit": "Soft fabric with some stretch, and the one-shoulder line runs diagonally down your body instead of straight across your bust. A bigger-chested reviewer says it fits perfectly.",
+     "price": null,
+     "priceDate": "Nov 28",
+     "image": "https://athleta.gap.com/webcontent/0062/162/096/cn62162096.jpg",
+     "shopmy": "https://go.shopmy.us/p-112567016",
+     "evidence": "few",
+     "headsUp": "One shoulder, so pair it with a strapless or convertible bra."
+    },
+    {
+     "id": "p-112570653",
+     "name": "Signature Rib V-Neck Top",
+     "category": "Top",
+     "type": "eliza",
+     "fit": "A very stretchy rib that fits close and moves with your bust, with a V-neck to open things up.",
+     "price": null,
+     "priceDate": "Nov 28",
+     "image": "https://athleta.gap.com/webcontent/0064/122/238/cn64122238.jpg",
+     "shopmy": "https://go.shopmy.us/p-112570653",
+     "evidence": "none"
+    },
+    {
+     "id": "p-112571577",
+     "name": "Signature Rib Asym Cardigan",
+     "category": "Cardigan",
+     "type": "eliza",
+     "fit": "A slim, stretchy rib that follows your shape, with snaps you can close as far up or down as suits your bust.",
+     "price": null,
+     "priceDate": "Nov 28",
+     "image": "https://athleta.gap.com/webcontent/0064/104/651/cn64104651.jpg",
+     "shopmy": "https://go.shopmy.us/p-112571577",
+     "evidence": "none"
+    },
+    {
+     "id": "p-112572907",
+     "name": "BodyMove Plunge Long Sleeve Bodysuit",
+     "category": "Bodysuit",
+     "type": "eliza",
+     "fit": "Very stretchy and close-fitting, with a plunge neckline that gives your bust room. A 36DD reviewer says it fits like a glove.",
+     "price": null,
+     "priceDate": "Nov 28",
+     "image": "https://athleta.gap.com/webcontent/0063/085/458/cn63085458.jpg",
+     "shopmy": "https://go.shopmy.us/p-112572907",
+     "evidence": "few",
+     "headsUp": "It’s a deep plunge, so wear a plunge bra if you don’t want yours to show."
+    },
+    {
+     "id": "p-112573426",
+     "name": "Transcend Scoop Dress",
+     "category": "Dress",
+     "type": "eliza",
+     "fit": "Stretchy and semi-fitted, with a scoop neck that’s easy to wear a bra under. A busty reviewer says it looks great.",
+     "price": null,
+     "priceDate": "Nov 28",
+     "image": "https://athleta.gap.com/webcontent/0062/327/352/cn62327352.jpg",
+     "shopmy": "https://go.shopmy.us/p-112573426",
+     "evidence": "few",
+     "headsUp": "The built-in shelf bra won’t do much at a bigger cup (one reviewer says it wouldn’t fit a full bust), so wear your own bra. The thin straps may show it."
+    }
+   ],
+   "showFrom": "2026-11-29T15:00:00Z"
+  },
+  {
    "name": "Swimwear",
    "note": "bustfit doesn't score swimwear yet, so these picks come from fuller-bust creators I trust and brands that make bigger cup sizes, plus one I've tried myself.",
    "picks": [
@@ -762,5 +1215,9 @@ window.BF_PICKS = {
     }
    ]
   }
- ]
+ ],
+ "updatedFrom": {
+  "at": "2026-11-29T15:00:00Z",
+  "text": "November 29, 2026"
+ }
 };
