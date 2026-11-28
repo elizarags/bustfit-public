@@ -63,6 +63,7 @@ h3 { font:600 18px/1.2 'Bricolage Grotesque',sans-serif; margin:0; overflow-wrap
 .styles { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:8px; }
 .styles .photo .fallback { padding:6px; font-size:13px; }
 .sale span { color:var(--muted); font-size:12px; }
+.shop { display:flex; flex-direction:column; gap:4px; }
 footer { margin-top:48px; padding:28px 0 40px; background:var(--soft); }
 footer h2 { font-size:24px; margin-bottom:6px; }
 footer p { margin:0 0 14px; max-width:40em; }
@@ -100,6 +101,7 @@ footer p { margin:0 0 14px; max-width:40em; }
   function slug(s) { return s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''); }
   function card(p, store) {
     if (p.type === 'brand') return brandCard(p, store);
+    if (p.type === 'bra') return braCard(p, store);
     var c = el('article', 'card'), link = p.shopmy, shop = p.store || store;
     c.dataset.store = store; c.dataset.product = p.name; c.dataset.type = p.type;
     var side = el('div', 'side'), pic = el('div', 'pic'), shown = null;
@@ -172,6 +174,37 @@ footer p { margin:0 0 14px; max-width:40em; }
     var f = el('div', 'foot'), a = el('a', 'btn', 'Shop ' + p.name + (/swim$/i.test(p.name) ? '' : ' swim')); a.href = p.url; a.target = '_blank'; a.rel = 'noopener';
     f.appendChild(a); b.appendChild(f); c.appendChild(b); return c;
   }
+  // A bra card (Bras): one bra, up to 3 shops, each with an optional sale line. No score, no review range.
+  function braCard(p, store) {
+    var c = el('article', 'card'), shops = (p.shops || []).filter(function (x) { return x.url; }).slice(0, 3);
+    c.dataset.store = store; c.dataset.product = p.name; c.dataset.type = p.type;
+    function sponsored(u) { return /^https:\/\/go\.shopmy\.us\//.test(u) ? 'noopener sponsored' : 'noopener'; }
+    var side = el('div', 'side'), pic = el('div', 'pic'), ph = el(shops.length ? 'a' : 'span', 'photo');
+    if (shops.length) { ph.href = shops[0].url; ph.target = '_blank'; ph.rel = sponsored(shops[0].url); ph.dataset.store = shops[0].store; }
+    ph.setAttribute('aria-label', p.name);
+    var fb = el('span', 'fallback'); fb.appendChild(el('small', null, p.name)); ph.appendChild(fb);
+    if (p.image) {
+      var img = document.createElement('img'); img.alt = p.name; img.loading = 'lazy';
+      img.referrerPolicy = 'no-referrer'; img.setAttribute('referrerpolicy', 'no-referrer');
+      img.addEventListener('error', function () { img.remove(); ph.dataset.imgFailed = '1'; }, { once: true });
+      img.src = p.image; ph.appendChild(img);
+    }
+    pic.appendChild(ph); side.appendChild(pic); side.appendChild(el('h3', null, p.name)); c.appendChild(side);
+    var b = el('div', 'body'), meta = el('div', 'meta'), tx = el('div', 'text');
+    if (p.style) meta.appendChild(el('span', 'kicker', p.style));
+    if (p.sizes) meta.appendChild(labelled(null, 'Sizes', p.sizes));
+    if (p.fit) tx.appendChild(labelled(null, 'Why this works', p.fit));
+    if (p.elizaNote) { var en = el('div', 'eliza'); en.appendChild(el('span', 'eliza-label', 'From Eliza (US 32/34J)')); en.appendChild(el('p', null, p.elizaNote)); tx.appendChild(en); }
+    b.appendChild(meta); b.appendChild(tx);
+    var f = el('div', 'foot');
+    shops.forEach(function (x) {
+      var w = el('div', 'shop');
+      if (x.sale) w.appendChild(labelled('sale', 'Sale', x.sale));
+      var a = el('a', 'btn', 'Shop at ' + x.store); a.href = x.url; a.target = '_blank'; a.rel = sponsored(x.url); a.dataset.store = x.store;
+      w.appendChild(a); f.appendChild(w);
+    });
+    b.appendChild(f); c.appendChild(b); return c;
+  }
   // Scheduled changes, checked once when the page loads.
   var now = Date.now();
   function due(at) { var t = Date.parse(at); return !isNaN(t) && now >= t; }
@@ -217,7 +250,7 @@ footer p { margin:0 0 14px; max-width:40em; }
   send('picks_pageview');
   function click(e) {
     var a = e.target.closest && e.target.closest('a.btn, a.photo'), c = a && a.closest('article.card');
-    if (c) send('picks_shop_click', { store: c.dataset.store, product: c.dataset.product, card_type: c.dataset.type });
+    if (c) { var props = { store: c.dataset.store, product: c.dataset.product, card_type: c.dataset.type }; if (a.dataset.store) props.shop = a.dataset.store; send('picks_shop_click', props); }
   }
   document.addEventListener('click', click); document.addEventListener('auxclick', click);
   function el(tag, cls, text) { var e = document.createElement(tag); e.className = cls; e.textContent = text; return e; }

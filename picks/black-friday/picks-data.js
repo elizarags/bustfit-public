@@ -10,6 +10,7 @@
 // type 'brand' (Swimwear): a brand, not one product. photos: up to 3 style photos. cups: cup range. url: the brand's own site (not an affiliate link).
 // sale + saleDate: an optional 'Sale:' line ('as of' the date). recommendedBy: '@handle, @handle', each linked to Instagram.
 // store: the shop for a product card that sits in a non-store section (Swimwear). whyLabel: replaces 'Why it should work'.
+// type 'bra' (Bras): style, sizes, fit ('Why this works'), elizaNote, and shops: up to 3 of {store, url, sale}; sale shows above its button when set.
 // price: fill in like '$48'. While null the card shows 'See price at store'.
 window.BF_PICKS = {
  "updated": "November 28, 2026",
@@ -1145,6 +1146,110 @@ window.BF_PICKS = {
     }
    ],
    "showFrom": "2026-11-29T15:00:00Z"
+  },
+  {
+   "name": "Bras",
+   "note": "bustfit doesn't score bras, so these are ones I wear myself.",
+   "picks": [
+    {
+     "id": "bra-chantelle-norah-comfort",
+     "type": "bra",
+     "name": "Chantelle Norah Comfort Underwire",
+     "style": "T-shirt / full coverage",
+     "image": "https://imagedelivery.net/F7sS-95ZHYY4YHIosS0oeQ/prod/production/ch-us/C13F10-0NL/FT/w=1024",
+     "sizes": "US 30–42, B–J",
+     "fit": "The comfiest underwire I've tried, with a hidden vertical seam for support and a natural shape that stays smooth under tops.",
+     "elizaNote": "The most comfortable underwire I've ever tried on, and my everyday bra for over a year. Be warned, it's more of a t-shirt bra: it gives a nice but natural shape from the side, but you won't get any cleavage (especially if you're bottom heavy), so it might not be the best choice for a lower neckline. Size down in the band for more support, or if you're between sizes, as it's quite stretchy. It looks textured in the photo but shows up quite smooth under tops. It has a vertical seam for support, but it's hidden on the backside of the cup.",
+     "shops": [
+      {
+       "store": "Bloomingdale's",
+       "url": "https://go.shopmy.us/p-109658452",
+       "sale": ""
+      },
+      {
+       "store": "Chantelle",
+       "url": "https://us.chantelle.com/product/norah-comfort-underwire-bra-nude-blush?cupSize=B&initialColor=Black",
+       "sale": ""
+      },
+      {
+       "store": "Nordstrom",
+       "url": "https://go.shopmy.us/p-112593274",
+       "sale": ""
+      }
+     ]
+    },
+    {
+     "id": "bra-chantelle-norah-plunge",
+     "type": "bra",
+     "name": "Chantelle Norah Plunge Bra",
+     "style": "Plunge",
+     "image": "https://imagedelivery.net/F7sS-95ZHYY4YHIosS0oeQ/prod/production/ch-us/C16MNA-011/FT/w=1024",
+     "sizes": "US 30–38, A–H",
+     "fit": "A comfy plunge with a stretch lace overlay you can adjust for more or less coverage.",
+     "elizaNote": "An amazing plunge option for comfort and adjustability, with such cute lace details that I don't mind if it shows a bit in some outfits. The stretch lace overlay isn't sewn down, so you can adjust it for the coverage you're looking for. I own it two cup sizes down for a bit of extra cleavage.",
+     "shops": [
+      {
+       "store": "Bloomingdale's",
+       "url": "https://go.shopmy.us/p-109657774",
+       "sale": ""
+      },
+      {
+       "store": "Chantelle",
+       "url": "https://us.chantelle.com/product/norah-chic-plunge-t-shirt-bra",
+       "sale": ""
+      },
+      {
+       "store": "Nordstrom",
+       "url": "https://go.shopmy.us/p-112597262",
+       "sale": ""
+      }
+     ]
+    },
+    {
+     "id": "bra-ewa-michalak-bm",
+     "type": "bra",
+     "name": "Ewa Michalak BM Balconette",
+     "style": "Balconette (fits more like a demi)",
+     "image": "https://miseczki.com/cdn/shop/products/5_4624717a-789f-4873-8c52-4c1a414be2e8_5000x.png?v=1762540617",
+     "sizes": "US 28–44, DD–O, custom sizing available",
+     "fit": "Narrower wires and more projected cups bring everything forward and up.",
+     "elizaNote": "The best-fitting bra I have ever tried on in my life!!! You may have heard “if your bra fits correctly you won't have cleavage,” and this bra disproves that completely. It has narrower wires and more projected cups than most brands, especially those available in the US, so it brings everything forward and up. It's also so, so pretty. A pretty penny, but handmade and unbelievable quality. Fits more like a demi than a full balconette on me.",
+     "shops": [
+      {
+       "store": "Miseczki (US retailer)",
+       "url": "https://miseczki.com/collections/ewa-michalak/products/ewa-michalak-bm-balconette-white",
+       "sale": ""
+      },
+      {
+       "store": "Ewa Michalak (ships from Poland)",
+       "url": "https://www.ewa-michalak.eu/product-eng-1841-Bra-soft-ecru-KM-BM-Antonina.html",
+       "sale": ""
+      }
+     ]
+    },
+    {
+     "id": "bra-fantasie-magdalena",
+     "type": "bra",
+     "name": "Fantasie Magdalena Balconette",
+     "style": "Balconette",
+     "image": "https://media.fantasie.com/medias/1200x1680-pdp-widescreen-FL103407-VIN-primary-Fantasie-Lingerie-Magdalena-Vintage-Green-Underwired-Balconette-Bra.jpg?context=bWFzdGVyfHByb2R1Y3RJbWFnZXN8MzU5NTQ3fGltYWdlL2pwZWd8YUdVd0wyaGhOeTh4TVRVMU9URXpNelV4TVRjeE1DOHhNakF3ZURFMk9EQmZjR1J3WDNkcFpHVnpZM0psWlc1ZlJrd3hNRE0wTURkZlZrbE9YM0J5YVcxaGNubGZSbUZ1ZEdGemFXVXRUR2x1WjJWeWFXVXRUV0ZuWkdGc1pXNWhMVlpwYm5SaFoyVXRSM0psWlc0dFZXNWtaWEozYVhKbFpDMUNZV3hqYjI1bGRIUmxMVUp5WVM1cWNHY3w5MDVhMTQwMjI2NTM0ZDUyZTA1ODkxMTI0MjMxYzg2Y2VjODFmYjkxMmRmMDRkMzg3MTg1OTQyNTUyNGNhMWJi",
+     "sizes": "US 30–38, D–J",
+     "fit": "Great lift and support in a slightly minimizing shape that's made for square and scoop necks.",
+     "elizaNote": "Amazing lift and support, and such a cute, flattering design. I find it a bit minimizing, and it's great with any square or scoop neck.",
+     "shops": [
+      {
+       "store": "Fantasie",
+       "url": "https://www.fantasie.com/us/en/us-outlet/lingerie/bras/balcony-bras/magdalena-vintage-green-balcony-bra/p/fl103407vin/",
+       "sale": ""
+      },
+      {
+       "store": "Nordstrom",
+       "url": "https://go.shopmy.us/p-112622226",
+       "sale": ""
+      }
+     ]
+    }
+   ]
   },
   {
    "name": "Swimwear",
