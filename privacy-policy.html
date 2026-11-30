@@ -303,15 +303,41 @@
 
     <!-- ── 5 ───────────────────────────────────────────────── -->
     <h2>5. Purchase detection</h2>
-    <p>On supported retailer websites, the extension detects when you reach an order confirmation page. When it does, it reads three things from the page:</p>
+    <p>bustfit notices some purchases so it can ask you later how the item fit. It does this in two ways, and you can also tell it yourself.</p>
+
+    <p><strong>Order confirmation pages.</strong> When you reach an order confirmation page that bustfit recognises on a supported store, it collects these details from the page (the order number can also come from the page's address):</p>
     <ul>
       <li>Your order number</li>
       <li>The name(s) of the item(s) you ordered</li>
       <li>Your estimated delivery date (if shown on the page)</li>
     </ul>
-    <p>This information is stored locally on your device and used for one purpose only: to prompt you for post-purchase fit feedback after you've received your order. It is never transmitted externally.</p>
-    <p>The extension does not read your payment details, delivery address, or any other information from order confirmation pages.</p>
-    <p>Supported retailers include Shopify-based stores, ASOS, Nordstrom, Net-a-Porter, Mytheresa, and WooCommerce stores. You can see the full list in the extension source code.</p>
+    <p>It's designed to work on Nordstrom, Nordstrom Rack, ASOS, Princess Polly (US, UK and Australia) and Abercrombie &amp; Fitch. It can also work on another supported store, such as Edikted, if its confirmation page uses a Shopify, WooCommerce or BigCommerce format bustfit recognises. It doesn't run on stores bustfit doesn't support.</p>
+
+    <p><strong>Amazon (US only).</strong> bustfit doesn't read Amazon's order confirmation pages. Instead, if you open the "Your Orders" page on amazon.com while bustfit is installed, it checks the orders loaded on that page, including any that load as you scroll. It doesn't open the page itself. For each order, it collects:</p>
+    <ul>
+      <li>The order number and the date you placed the order</li>
+      <li>The name(s) of the item(s), including items that aren't clothing</li>
+      <li>The delivery or refund status, and the delivery date once it's been delivered</li>
+    </ul>
+    <p>The first time, bustfit saves only the order numbers, the most recent order date and when it made this check, so it can recognise new orders later. It doesn't save the item names from that first check. On later visits, it saves the details of orders it identifies as new, as described below. The status is used to find the delivery date and to avoid asking about refunded orders. The status text itself isn't saved.</p>
+
+    <p><strong>"Did you buy this?"</strong> If you return to a product bustfit has scored and it hasn't matched the product to an order, it may ask whether you bought it. If you choose Yes, it saves the product's ID and the page's title so it can ask how the item fit. If you choose No, it saves the product's ID and the time so it doesn't ask about that product again.</p>
+
+    <p><strong>What's saved and how it's used.</strong> For each order it detects, bustfit saves the order number, item names, purchase date (for a confirmation page, when bustfit detected it), delivery date if known, how it was detected, any matching products you've scored, and when to ask about the fit and whether you've answered. It saves the order even if it doesn't match anything you've scored. bustfit uses these details to:</p>
+    <ul>
+      <li>match your order to products you've recently scored</li>
+      <li>decide when to ask how a matching item fit, and show a reminder on the bustfit icon (it doesn't ask about orders Amazon shows as refunded)</li>
+      <li>avoid recording the same order twice, or asking "Did you buy this?" about an item it has already matched</li>
+      <li>keep the purchase count and event log described in Section 9, which include the order number and any matching product's ID</li>
+    </ul>
+
+    <p>The order record saved by bustfit stays on your device. bustfit doesn't send us or anyone else that record, including its order number, dates or list of items. Related details can be sent in these cases:</p>
+    <ul>
+      <li><strong>You answer a fit question:</strong> your answer and the product it's about are handled as described in Section 7.</li>
+      <li><strong>You send a "Let us know" report or panel feedback:</strong> it includes the address of the page that's open (Sections 6 and 16). If that's an order page, its address could contain an order number.</li>
+      <li><strong>bustfit has trouble recognising or reading a confirmation page:</strong> it may automatically send the limited error report described in Section 6, with order numbers in the page's address masked.</li>
+    </ul>
+    <p>From these order pages, bustfit doesn't collect or save your name, payment details, delivery address or order total. Saved order details stay in the extension's storage until you clear it or uninstall bustfit (Section 13).</p>
 
     <!-- ── 6 ───────────────────────────────────────────────── -->
     <h2>6. "Let us know" &amp; automatic error monitoring</h2>
