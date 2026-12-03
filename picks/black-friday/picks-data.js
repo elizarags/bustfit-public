@@ -1472,6 +1472,32 @@ window.BF_PICKS = {
      "evidence": "few"
     },
     {
+     "id": "p-115507245",
+     "name": "Ribbed V-Neck Top",
+     "store": "H&M",
+     "category": "Top",
+     "type": "eliza",
+     "fit": "A low-cut V-neck and a ruched seam at the center of the bust give your chest room, in a fitted cotton rib. It’s cut short, so it pairs best with high-waisted bottoms.",
+     "price": null,
+     "priceDate": "Dec 3",
+     "image": "https://image.hm.com/assets/hm/04/43/044390129fcea38e75ffc85884c58e0cd2c8b011.jpg",
+     "shopmy": "https://go.shopmy.us/p-115507245",
+     "evidence": "none"
+    },
+    {
+     "id": "p-115507090",
+     "name": "Bra-Free Rib Scoop Neck Tank",
+     "store": "Abercrombie & Fitch",
+     "category": "Tank",
+     "type": "eliza",
+     "fit": "Stretchy cotton rib with a scoop neck and a shelf bra with removable pads, 21\" long in a small. A 36J reviewer says it gives great support and is a little roomier in the waist than the 90s cami.",
+     "price": null,
+     "priceDate": "Dec 3",
+     "image": "https://img.abercrombie.com/is/image/anf/KIC_139-6215-00504-112_prod1?policy=product-medium&wid=350&hei=438",
+     "shopmy": "https://go.shopmy.us/p-115507090",
+     "evidence": "few"
+    },
+    {
      "id": "basics-tips",
      "type": "tips",
      "name": "How to find basics that work",
