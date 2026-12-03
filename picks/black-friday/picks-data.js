@@ -16,7 +16,7 @@
 // Brand cards may also carry button (the button's text) and photoAlt (alt text for the style photos).
 // type 'tips' (Basics): name is the card's heading, tips is a list of short lines. No link, no score.
 window.BF_PICKS = {
- "updated": "November 28, 2026",
+ "updated": "December 3, 2026",
  "stores": [
   {
    "name": "Abercrombie & Fitch",
@@ -82,6 +82,18 @@ window.BF_PICKS = {
   {
    "name": "Urban Outfitters",
    "picks": [
+    {
+     "id": "p-110362473",
+     "name": "Kimchi Blue Irene Sheer Lace Ruffle Bell Sleeve Top",
+     "category": "Long-sleeve top",
+     "type": "eliza",
+     "fit": "Stretchy semi-sheer lace with a plunging V-neck and a body-hugging fit plus a peplum flare to balance the bust. Fuller bust reviewer: \"I absolutely LOOOOVE this top and the whole kimchi blue line bc they all accommodate my larger bust.\"",
+     "price": null,
+     "priceDate": "Nov 24",
+     "image": "https://images.urbndata.com/is/image/UrbanOutfitters/102408176_004_b",
+     "shopmy": "https://go.shopmy.us/p-110362473",
+     "evidence": "few"
+    },
     {
      "id": "p-110351581",
      "name": "WeWoreWhat Cinched Waist Cardigan",
@@ -158,18 +170,6 @@ window.BF_PICKS = {
      "evidence": "none"
     },
     {
-     "id": "p-110362473",
-     "name": "Kimchi Blue Irene Sheer Lace Ruffle Bell Sleeve Top",
-     "category": "Long-sleeve top",
-     "type": "eliza",
-     "fit": "Stretchy semi-sheer lace with a plunging V-neck and a body-hugging fit plus a peplum flare to balance the bust. Fuller bust reviewer: \"I absolutely LOOOOVE this top and the whole kimchi blue line bc they all accommodate my larger bust.\"",
-     "price": null,
-     "priceDate": "Nov 24",
-     "image": "https://images.urbndata.com/is/image/UrbanOutfitters/102408176_004_b",
-     "shopmy": "https://go.shopmy.us/p-110362473",
-     "evidence": "few"
-    },
-    {
      "id": "p-110366312",
      "name": "Motel Lanie Jersey Knit Asymmetric Ruched Mini Dress",
      "category": "Dress",
@@ -211,20 +211,6 @@ window.BF_PICKS = {
    "name": "Hollister",
    "picks": [
     {
-     "id": "p-109358455",
-     "name": "Ciara Short-Sleeve Top",
-     "category": "Top",
-     "type": "eliza",
-     "fit": "Size for your bust and let the back tie pull in the waist, so you don't have to choose between fitting your chest or your middle. A bit of stretch helps it lie smooth.",
-     "price": null,
-     "priceDate": "Nov 23",
-     "image": "https://img.hollisterco.com/is/image/anf/KIC_340-6338-00172-900_model1?policy=product-medium",
-     "shopmy": "https://go.shopmy.us/p-109358455",
-     "evidence": "none",
-     "headsUp": "Heads up: bustfit may score this lower than you’d expect, because it doesn’t fully credit back ties yet.",
-     "elizaNote": "Size large worked amazing for me and the tie is a thick ribbon so it makes the top even more elevated and doesn't make the waist fold weirdly. Hook and eye front so can be adjusted for lower coverage as well."
-    },
-    {
      "id": "p-109359256",
      "name": "Curvy Ruffle Trim Tunic Top",
      "category": "Top",
@@ -238,6 +224,20 @@ window.BF_PICKS = {
      "reviewNote": "It fits the chest perfectly.",
      "attribution": "34H reviewer, Hollister",
      "shownIn": "navy"
+    },
+    {
+     "id": "p-109358455",
+     "name": "Ciara Short-Sleeve Top",
+     "category": "Top",
+     "type": "eliza",
+     "fit": "Size for your bust and let the back tie pull in the waist, so you don't have to choose between fitting your chest or your middle. A bit of stretch helps it lie smooth.",
+     "price": null,
+     "priceDate": "Nov 23",
+     "image": "https://img.hollisterco.com/is/image/anf/KIC_340-6338-00172-900_model1?policy=product-medium",
+     "shopmy": "https://go.shopmy.us/p-109358455",
+     "evidence": "none",
+     "headsUp": "Heads up: bustfit may score this lower than you’d expect, because it doesn’t fully credit back ties yet.",
+     "elizaNote": "Size large worked amazing for me and the tie is a thick ribbon so it makes the top even more elevated and doesn't make the waist fold weirdly. Hook and eye front so can be adjusted for lower coverage as well."
     },
     {
      "id": "p-109360434",
@@ -1098,30 +1098,6 @@ window.BF_PICKS = {
      "headsUp": "One shoulder, so pair it with a strapless or convertible bra."
     },
     {
-     "id": "p-112570653",
-     "name": "Signature Rib V-Neck Top",
-     "category": "Top",
-     "type": "eliza",
-     "fit": "A very stretchy rib that fits close and moves with your bust, with a V-neck to open things up.",
-     "price": null,
-     "priceDate": "Nov 28",
-     "image": "https://athleta.gap.com/webcontent/0064/122/238/cn64122238.jpg",
-     "shopmy": "https://go.shopmy.us/p-112570653",
-     "evidence": "none"
-    },
-    {
-     "id": "p-112571577",
-     "name": "Signature Rib Asym Cardigan",
-     "category": "Cardigan",
-     "type": "eliza",
-     "fit": "A slim, stretchy rib that follows your shape, with snaps you can close as far up or down as suits your bust.",
-     "price": null,
-     "priceDate": "Nov 28",
-     "image": "https://athleta.gap.com/webcontent/0064/104/651/cn64104651.jpg",
-     "shopmy": "https://go.shopmy.us/p-112571577",
-     "evidence": "none"
-    },
-    {
      "id": "p-112572907",
      "name": "BodyMove Plunge Long Sleeve Bodysuit",
      "category": "Bodysuit",
@@ -1146,6 +1122,30 @@ window.BF_PICKS = {
      "shopmy": "https://go.shopmy.us/p-112573426",
      "evidence": "few",
      "headsUp": "The built-in shelf bra won’t do much at a bigger cup (one reviewer says it wouldn’t fit a full bust), so wear your own bra. The thin straps may show it."
+    },
+    {
+     "id": "p-112570653",
+     "name": "Signature Rib V-Neck Top",
+     "category": "Top",
+     "type": "eliza",
+     "fit": "A very stretchy rib that fits close and moves with your bust, with a V-neck to open things up.",
+     "price": null,
+     "priceDate": "Nov 28",
+     "image": "https://athleta.gap.com/webcontent/0064/122/238/cn64122238.jpg",
+     "shopmy": "https://go.shopmy.us/p-112570653",
+     "evidence": "none"
+    },
+    {
+     "id": "p-112571577",
+     "name": "Signature Rib Asym Cardigan",
+     "category": "Cardigan",
+     "type": "eliza",
+     "fit": "A slim, stretchy rib that follows your shape, with snaps you can close as far up or down as suits your bust.",
+     "price": null,
+     "priceDate": "Nov 28",
+     "image": "https://athleta.gap.com/webcontent/0064/104/651/cn64104651.jpg",
+     "shopmy": "https://go.shopmy.us/p-112571577",
+     "evidence": "none"
     }
    ],
    "showFrom": "2026-11-29T15:00:00Z"
@@ -1154,6 +1154,59 @@ window.BF_PICKS = {
    "name": "Jumpsuits",
    "lead": "You asked, I went looking: your requests from my stories.",
    "picks": [
+    {
+     "id": "p-115482644",
+     "name": "ASOS DESIGN 100% linen wrap jumpsuit",
+     "store": "ASOS",
+     "category": "Jumpsuit",
+     "type": "eliza",
+     "fit": "The wrap front lets you set how much room your bust gets, with a halter neck and easy wide legs. One bigger-busted reviewer loves it for work and wears a cami underneath, since it sits a little low.",
+     "price": null,
+     "priceDate": "Dec 3",
+     "image": "https://images.asos-media.com/products/asos-design-100-linen-wrap-jumpsuit-in-chocolate/209729619-1-brown",
+     "shopmy": "https://go.shopmy.us/p-115482644",
+     "evidence": "few"
+    },
+    {
+     "id": "p-115482481",
+     "name": "Shapellx Plunge Shaping Wide Leg Jumpsuit",
+     "store": "Nordstrom",
+     "category": "Jumpsuit",
+     "type": "eliza",
+     "fit": "A deep plunge gives your bust plenty of room, the built-in shapewear defines your waist, and the bust pads come out if you’d rather wear your own bra. Fuller bust review: “I have a very large breast and a triple D and this jumpsuit was perfect for me because it pulled my waist in and gave me the support I need…”",
+     "price": null,
+     "priceDate": "Dec 3",
+     "image": "https://n.nordstrommedia.com/it/87e6d62c-fdb6-40f3-9ba8-8750edacb0db.jpeg",
+     "shopmy": "https://go.shopmy.us/p-115482481",
+     "evidence": "few",
+     "headsUp": "The back isn't shown in the images but the description claims a “cross back,” so you may not be able to wear a traditional bra with it."
+    },
+    {
+     "id": "p-115481846",
+     "name": "Vince Camuto Twist Front Jersey Jumpsuit",
+     "store": "Nordstrom",
+     "category": "Jumpsuit",
+     "type": "eliza",
+     "fit": "The twist at the front adds room for your bust, and the stretch jersey drapes instead of clinging. A 34J reviewer calls it perfect for short torsos and wears it with a bralette.",
+     "price": null,
+     "priceDate": "Dec 3",
+     "image": "https://n.nordstrommedia.com/it/5187269c-98f0-4f9f-8058-b7168bc44a7a.jpeg",
+     "shopmy": "https://go.shopmy.us/p-115481846",
+     "evidence": "few"
+    },
+    {
+     "id": "p-115479782",
+     "name": "Levi's Premium Seamed Wide-Leg Denim Jumpsuit",
+     "store": "Macy's",
+     "category": "Jumpsuit",
+     "type": "eliza",
+     "fit": "Adjustable straps let you set the fit at your bust. A very busty reviewer says the top fit with room to spare, and tightening the straps took care of the extra.",
+     "price": null,
+     "priceDate": "Dec 3",
+     "image": "https://slimages.macysassets.com/is/image/MCY/products/4/optimized/40006094_fpx.tif?$filterlrg$&wid=327",
+     "shopmy": "https://go.shopmy.us/p-115479782",
+     "evidence": "few"
+    },
     {
      "id": "p-115483193",
      "name": "Nobody's Child Jayda cotton v-neck shirred bodice wide leg jumpsuit",
@@ -1181,45 +1234,6 @@ window.BF_PICKS = {
      "evidence": "none"
     },
     {
-     "id": "p-115482644",
-     "name": "ASOS DESIGN 100% linen wrap jumpsuit",
-     "store": "ASOS",
-     "category": "Jumpsuit",
-     "type": "eliza",
-     "fit": "The wrap front lets you set how much room your bust gets, with a halter neck and easy wide legs. One bigger-busted reviewer loves it for work and wears a cami underneath, since it sits a little low.",
-     "price": null,
-     "priceDate": "Dec 3",
-     "image": "https://images.asos-media.com/products/asos-design-100-linen-wrap-jumpsuit-in-chocolate/209729619-1-brown",
-     "shopmy": "https://go.shopmy.us/p-115482644",
-     "evidence": "few"
-    },
-    {
-     "id": "p-115482481",
-     "name": "Shapellx Plunge Shaping Wide Leg Jumpsuit",
-     "store": "Nordstrom",
-     "category": "Jumpsuit",
-     "type": "eliza",
-     "fit": "A deep plunge gives your bust plenty of room, the built-in shapewear defines your waist, and the bust pads come out if you’d rather wear your own bra.",
-     "price": null,
-     "priceDate": "Dec 3",
-     "image": "https://n.nordstrommedia.com/it/87e6d62c-fdb6-40f3-9ba8-8750edacb0db.jpeg",
-     "shopmy": "https://go.shopmy.us/p-115482481",
-     "evidence": "none"
-    },
-    {
-     "id": "p-115481846",
-     "name": "Vince Camuto Twist Front Jersey Jumpsuit",
-     "store": "Nordstrom",
-     "category": "Jumpsuit",
-     "type": "eliza",
-     "fit": "The twist at the front adds room for your bust, and the stretch jersey drapes instead of clinging. A 34J reviewer calls it perfect for short torsos and wears it with a bralette.",
-     "price": null,
-     "priceDate": "Dec 3",
-     "image": "https://n.nordstrommedia.com/it/5187269c-98f0-4f9f-8058-b7168bc44a7a.jpeg",
-     "shopmy": "https://go.shopmy.us/p-115481846",
-     "evidence": "few"
-    },
-    {
      "id": "p-115481309",
      "name": "Yumi Batwing Stretch Jumpsuit",
      "store": "Nordstrom",
@@ -1238,12 +1252,13 @@ window.BF_PICKS = {
      "store": "Nordstrom",
      "category": "Jumpsuit",
      "type": "eliza",
-     "fit": "A smooth, stretchy knit that follows your curves, with a scoop neck that’s easy to wear a bra under.",
+     "fit": "A smooth, stretchy knit that follows your curves, with a scoop neck that allows some room for your chest to breathe, breaking up the area and adding shape.",
      "price": null,
      "priceDate": "Dec 3",
      "image": "https://n.nordstrommedia.com/it/b61783c9-0e88-46df-9d54-db95593579bb.jpeg",
      "shopmy": "https://go.shopmy.us/p-115480307",
-     "evidence": "none"
+     "evidence": "none",
+     "headsUp": "The neckline is wide, so it may need a strapless bra."
     },
     {
      "id": "p-115480088",
@@ -1256,7 +1271,8 @@ window.BF_PICKS = {
      "priceDate": "Dec 3",
      "image": "https://slimages.macysassets.com/is/image/MCY/products/1/optimized/37221791_fpx.tif?$filterlrg$&wid=327",
      "shopmy": "https://go.shopmy.us/p-115480088",
-     "evidence": "none"
+     "evidence": "none",
+     "headsUp": "Size to your bust as the waist is cinched to provide shape. The denim should provide some support at your bust as well."
     },
     {
      "id": "p-115480025",
@@ -1270,38 +1286,12 @@ window.BF_PICKS = {
      "image": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/38998198_fpx.tif?$filterlrg$&wid=327",
      "shopmy": "https://go.shopmy.us/p-115480025",
      "evidence": "none"
-    },
-    {
-     "id": "p-115479782",
-     "name": "Levi's Premium Seamed Wide-Leg Denim Jumpsuit",
-     "store": "Macy's",
-     "category": "Jumpsuit",
-     "type": "eliza",
-     "fit": "Adjustable straps let you set the fit at your bust. A very busty reviewer says the top fit with room to spare, and tightening the straps took care of the extra.",
-     "price": null,
-     "priceDate": "Dec 3",
-     "image": "https://slimages.macysassets.com/is/image/MCY/products/4/optimized/40006094_fpx.tif?$filterlrg$&wid=327",
-     "shopmy": "https://go.shopmy.us/p-115479782",
-     "evidence": "few"
     }
    ]
   },
   {
    "name": "Boxy crops",
    "picks": [
-    {
-     "id": "p-115491915",
-     "name": "Calvin Klein Jeans heritage logo cropped boxy t-shirt",
-     "store": "ASOS",
-     "category": "Boxy tee",
-     "type": "eliza",
-     "fit": "A relaxed, boxy cut with dropped shoulders, so there’s room through your bust and the body hangs loose. Cropped length, so check the size chart for how long it runs.",
-     "price": null,
-     "priceDate": "Dec 3",
-     "image": "https://images.asos-media.com/products/calvin-klein-jeans-heritage-logo-cropped-boxy-t-shirt-in-green/210098002-1-enchantedf",
-     "shopmy": "https://go.shopmy.us/p-115491915",
-     "evidence": "none"
-    },
     {
      "id": "p-115491716",
      "name": "ASOS DESIGN boxy cropped t-shirt",
@@ -1314,6 +1304,32 @@ window.BF_PICKS = {
      "image": "https://images.asos-media.com/products/asos-design-boxy-cropped-t-shirt-in-white/208291594-1-white",
      "shopmy": "https://go.shopmy.us/p-115491716",
      "evidence": "few"
+    },
+    {
+     "id": "p-115490207",
+     "name": "Richer Poorer The Relaxed Crop Tee",
+     "store": "Nordstrom",
+     "category": "Boxy tee",
+     "type": "eliza",
+     "fit": "Their top-selling crop: a relaxed, beefy cotton tee with dropped shoulders for room across your bust. A 34DD reviewer wears XS and loves it so much she owns it in “every color.”",
+     "price": null,
+     "priceDate": "Dec 3",
+     "image": "https://n.nordstrommedia.com/it/44ddcaa6-47b6-47ff-a8d4-dc4e09600175.jpeg",
+     "shopmy": "https://go.shopmy.us/p-115490207",
+     "evidence": "few"
+    },
+    {
+     "id": "p-115491915",
+     "name": "Calvin Klein Jeans heritage logo cropped boxy t-shirt",
+     "store": "ASOS",
+     "category": "Boxy tee",
+     "type": "eliza",
+     "fit": "A relaxed, boxy cut with dropped shoulders, so there’s room through your bust and the body hangs loose. Cropped length, so check the size chart for how long it runs.",
+     "price": null,
+     "priceDate": "Dec 3",
+     "image": "https://images.asos-media.com/products/calvin-klein-jeans-heritage-logo-cropped-boxy-t-shirt-in-green/210098002-1-enchantedf",
+     "shopmy": "https://go.shopmy.us/p-115491915",
+     "evidence": "none"
     },
     {
      "id": "p-115491567",
@@ -1334,7 +1350,7 @@ window.BF_PICKS = {
      "store": "Nordstrom",
      "category": "Boxy tee",
      "type": "eliza",
-     "fit": "Oversized and boxy, with a slightly longer length than a classic crop, so your bust gets room and the hem has length to spare.",
+     "fit": "Oversized and boxy, with a slightly longer length than a classic crop, so your bust gets room and the hem has length to spare. The wide neckline cut should also allow extra space through the chest, preventing the fabric from bunching around it and shortening the shirt.",
      "price": null,
      "priceDate": "Dec 3",
      "image": "https://n.nordstrommedia.com/it/5e8ee80a-10fb-4faf-83f5-c8a60c85b80f.jpeg",
@@ -1366,21 +1382,9 @@ window.BF_PICKS = {
      "image": "https://n.nordstrommedia.com/it/b874e3a0-0dad-48a3-bb9a-b78a8d0eec74.jpeg",
      "shopmy": "https://go.shopmy.us/p-115490719",
      "evidence": "none"
-    },
-    {
-     "id": "p-115490207",
-     "name": "Richer Poorer The Relaxed Crop Tee",
-     "store": "Nordstrom",
-     "category": "Boxy tee",
-     "type": "eliza",
-     "fit": "Their top-selling crop: a relaxed, beefy cotton tee with dropped shoulders for room across your bust.",
-     "price": null,
-     "priceDate": "Dec 3",
-     "image": "https://n.nordstrommedia.com/it/44ddcaa6-47b6-47ff-a8d4-dc4e09600175.jpeg",
-     "shopmy": "https://go.shopmy.us/p-115490207",
-     "evidence": "none"
     }
-   ]
+   ],
+   "note": "Boxy items are rated lower in bustfit, so these picks are based on a few things: #1 slightly longer crop length, ideally 20-22\", #2 heavier weight and low stretch fabrics as they are less likely to get caught and bunch around the bust, #3 drop shoulders, which provide more space through the bust."
   },
   {
    "name": "Basics",
@@ -1433,19 +1437,6 @@ window.BF_PICKS = {
      "evidence": "few"
     },
     {
-     "id": "p-115502520",
-     "name": "Everyday Tee",
-     "store": "Abercrombie & Fitch",
-     "category": "Tee",
-     "type": "eliza",
-     "fit": "An easy fit in 100% cotton, 24\" long in a small, so it has length to cover your bust and still tuck in.",
-     "price": null,
-     "priceDate": "Dec 3",
-     "image": "https://img.abercrombie.com/is/image/anf/KIC_139-6475-00425-100_prod1?policy=product-medium&wid=350&hei=438",
-     "shopmy": "https://go.shopmy.us/p-115502520",
-     "evidence": "none"
-    },
-    {
      "id": "p-115502470",
      "name": "Seamless Fabric Baby Tee",
      "store": "Abercrombie & Fitch",
@@ -1457,6 +1448,32 @@ window.BF_PICKS = {
      "image": "https://img.abercrombie.com/is/image/anf/KIC_139-3193-1256-112_prod1?policy=product-medium&wid=350&hei=438",
      "shopmy": "https://go.shopmy.us/p-115502470",
      "evidence": "few"
+    },
+    {
+     "id": "p-115507090",
+     "name": "Bra-Free Rib Scoop Neck Tank",
+     "store": "Abercrombie & Fitch",
+     "category": "Tank",
+     "type": "eliza",
+     "fit": "Stretchy cotton rib with a scoop neck and a shelf bra with removable pads, 21\" long in a small. A 36J reviewer says it gives great support and is a little roomier in the waist than the 90s cami.",
+     "price": null,
+     "priceDate": "Dec 3",
+     "image": "https://img.abercrombie.com/is/image/anf/KIC_139-6215-00504-112_prod1?policy=product-medium&wid=350&hei=438",
+     "shopmy": "https://go.shopmy.us/p-115507090",
+     "evidence": "few"
+    },
+    {
+     "id": "p-115502520",
+     "name": "Everyday Tee",
+     "store": "Abercrombie & Fitch",
+     "category": "Tee",
+     "type": "eliza",
+     "fit": "An easy fit in 100% cotton, 24\" long in a small, so it has length to cover your bust and still tuck in.",
+     "price": null,
+     "priceDate": "Dec 3",
+     "image": "https://img.abercrombie.com/is/image/anf/KIC_139-6475-00425-100_prod1?policy=product-medium&wid=350&hei=438",
+     "shopmy": "https://go.shopmy.us/p-115502520",
+     "evidence": "none"
     },
     {
      "id": "p-115502414",
@@ -1483,19 +1500,6 @@ window.BF_PICKS = {
      "image": "https://image.hm.com/assets/hm/04/43/044390129fcea38e75ffc85884c58e0cd2c8b011.jpg",
      "shopmy": "https://go.shopmy.us/p-115507245",
      "evidence": "none"
-    },
-    {
-     "id": "p-115507090",
-     "name": "Bra-Free Rib Scoop Neck Tank",
-     "store": "Abercrombie & Fitch",
-     "category": "Tank",
-     "type": "eliza",
-     "fit": "Stretchy cotton rib with a scoop neck and a shelf bra with removable pads, 21\" long in a small. A 36J reviewer says it gives great support and is a little roomier in the waist than the 90s cami.",
-     "price": null,
-     "priceDate": "Dec 3",
-     "image": "https://img.abercrombie.com/is/image/anf/KIC_139-6215-00504-112_prod1?policy=product-medium&wid=350&hei=438",
-     "shopmy": "https://go.shopmy.us/p-115507090",
-     "evidence": "few"
     },
     {
      "id": "basics-tips",
@@ -1578,7 +1582,7 @@ window.BF_PICKS = {
      "image": "https://miseczki.com/cdn/shop/products/5_4624717a-789f-4873-8c52-4c1a414be2e8_5000x.png?v=1762540617",
      "sizes": "US 28–44, DD–O, custom sizing available",
      "fit": "Narrower wires and more projected cups bring everything forward and up.",
-     "elizaNote": "The best-fitting bra I have ever tried on in my life!!! You may have heard “if your bra fits correctly you won't have cleavage,” and this bra disproves that completely. It has narrower wires and more projected cups than most brands, especially those available in the US, so it brings everything forward and up. It's also so, so pretty. A pretty penny, but handmade and unbelievable quality. Fits more like a demi than a full balconette on me.",
+     "elizaNote": "The best-fitting bra I have ever tried on in my life!!! You may have heard “if your bra fits correctly you won't have cleavage,” and this bra disproves that completely. It has narrower wires and more projected cups than most brands, especially those available in the US, so it brings everything forward and up. It's also so, so pretty. Expensive, but handmade and unbelievable quality. Fits more like a demi than a full balconette on me. Firm band.",
      "shops": [
       {
        "store": "Miseczki (US retailer)",
@@ -1685,9 +1689,5 @@ window.BF_PICKS = {
     }
    ]
   }
- ],
- "updatedFrom": {
-  "at": "2026-11-29T15:00:00Z",
-  "text": "November 29, 2026"
- }
+ ]
 };
