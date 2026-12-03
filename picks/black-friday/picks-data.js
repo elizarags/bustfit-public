@@ -12,6 +12,9 @@
 // store: the shop for a product card that sits in a non-store section (Swimwear). whyLabel: replaces 'Why it should work'.
 // type 'bra' (Bras): style, sizes, fit ('Why this works'), elizaNote, and shops: up to 3 of {store, url, sale}; sale shows above its button when set.
 // price: fill in like '$48'. While null the card shows 'See price at store'.
+// lead: an optional line shown above a section's heading (the "You asked for it" intro above Jumpsuits).
+// Brand cards may also carry button (the button's text) and photoAlt (alt text for the style photos).
+// type 'tips' (Basics): name is the card's heading, tips is a list of short lines. No link, no score.
 window.BF_PICKS = {
  "updated": "November 28, 2026",
  "stores": [
@@ -1146,6 +1149,342 @@ window.BF_PICKS = {
     }
    ],
    "showFrom": "2026-11-29T15:00:00Z"
+  },
+  {
+   "name": "Jumpsuits",
+   "lead": "You asked, I went looking: your requests from my stories.",
+   "picks": [
+    {
+     "id": "p-115483193",
+     "name": "Nobody's Child Jayda cotton v-neck shirred bodice wide leg jumpsuit",
+     "store": "ASOS",
+     "category": "Jumpsuit",
+     "type": "eliza",
+     "fit": "Shirring across the bodice gives with your bust instead of pulling flat across it, and the tie front and V-neck let you choose how it sits.",
+     "price": null,
+     "priceDate": "Dec 3",
+     "image": "https://images.asos-media.com/products/nobodys-child-jayda-cotton-v-neck-shirred-bodice-wide-leg-jumpsuit-in-chocolate/210167699-1-brown",
+     "shopmy": "https://go.shopmy.us/p-115483193",
+     "evidence": "none"
+    },
+    {
+     "id": "p-115483048",
+     "name": "Miss Selfridge deep v-neck romper",
+     "store": "ASOS",
+     "category": "Romper",
+     "type": "eliza",
+     "fit": "Soft, stretchy jersey with a deep V that leaves your bust room, plus a fitted waist so it doesn’t hang straight down from your chest.",
+     "price": null,
+     "priceDate": "Dec 3",
+     "image": "https://images.asos-media.com/products/miss-selfridge-deep-v-neck-romper-in-black/210832475-1-black",
+     "shopmy": "https://go.shopmy.us/p-115483048",
+     "evidence": "none"
+    },
+    {
+     "id": "p-115482644",
+     "name": "ASOS DESIGN 100% linen wrap jumpsuit",
+     "store": "ASOS",
+     "category": "Jumpsuit",
+     "type": "eliza",
+     "fit": "The wrap front lets you set how much room your bust gets, with a halter neck and easy wide legs. One bigger-busted reviewer loves it for work and wears a cami underneath, since it sits a little low.",
+     "price": null,
+     "priceDate": "Dec 3",
+     "image": "https://images.asos-media.com/products/asos-design-100-linen-wrap-jumpsuit-in-chocolate/209729619-1-brown",
+     "shopmy": "https://go.shopmy.us/p-115482644",
+     "evidence": "few"
+    },
+    {
+     "id": "p-115482481",
+     "name": "Shapellx Plunge Shaping Wide Leg Jumpsuit",
+     "store": "Nordstrom",
+     "category": "Jumpsuit",
+     "type": "eliza",
+     "fit": "A deep plunge gives your bust plenty of room, the built-in shapewear defines your waist, and the bust pads come out if you’d rather wear your own bra.",
+     "price": null,
+     "priceDate": "Dec 3",
+     "image": "https://n.nordstrommedia.com/it/87e6d62c-fdb6-40f3-9ba8-8750edacb0db.jpeg",
+     "shopmy": "https://go.shopmy.us/p-115482481",
+     "evidence": "none"
+    },
+    {
+     "id": "p-115481846",
+     "name": "Vince Camuto Twist Front Jersey Jumpsuit",
+     "store": "Nordstrom",
+     "category": "Jumpsuit",
+     "type": "eliza",
+     "fit": "The twist at the front adds room for your bust, and the stretch jersey drapes instead of clinging. A 34J reviewer calls it perfect for short torsos and wears it with a bralette.",
+     "price": null,
+     "priceDate": "Dec 3",
+     "image": "https://n.nordstrommedia.com/it/5187269c-98f0-4f9f-8058-b7168bc44a7a.jpeg",
+     "shopmy": "https://go.shopmy.us/p-115481846",
+     "evidence": "few"
+    },
+    {
+     "id": "p-115481309",
+     "name": "Yumi Batwing Stretch Jumpsuit",
+     "store": "Nordstrom",
+     "category": "Jumpsuit",
+     "type": "eliza",
+     "fit": "Batwing sleeves give you lots of room up top, a little stretch keeps it comfortable, and the tie waist brings it back in so you keep your shape.",
+     "price": null,
+     "priceDate": "Dec 3",
+     "image": "https://n.nordstrommedia.com/it/3942214d-9c1c-4025-bf42-8e7a752b2c58.jpeg",
+     "shopmy": "https://go.shopmy.us/p-115481309",
+     "evidence": "none"
+    },
+    {
+     "id": "p-115480307",
+     "name": "Naked Wardrobe Smooth Scoop Neck Long Sleeve Jumpsuit",
+     "store": "Nordstrom",
+     "category": "Jumpsuit",
+     "type": "eliza",
+     "fit": "A smooth, stretchy knit that follows your curves, with a scoop neck that’s easy to wear a bra under.",
+     "price": null,
+     "priceDate": "Dec 3",
+     "image": "https://n.nordstrommedia.com/it/b61783c9-0e88-46df-9d54-db95593579bb.jpeg",
+     "shopmy": "https://go.shopmy.us/p-115480307",
+     "evidence": "none"
+    },
+    {
+     "id": "p-115480088",
+     "name": "DKNY Jeans Wide-Leg Cap-Sleeve Denim Jumpsuit",
+     "store": "Macy's",
+     "category": "Jumpsuit",
+     "type": "eliza",
+     "fit": "The front zip lets you open the collar as far as suits your bust, and a touch of stretch in the denim gives it a little more room to move.",
+     "price": null,
+     "priceDate": "Dec 3",
+     "image": "https://slimages.macysassets.com/is/image/MCY/products/1/optimized/37221791_fpx.tif?$filterlrg$&wid=327",
+     "shopmy": "https://go.shopmy.us/p-115480088",
+     "evidence": "none"
+    },
+    {
+     "id": "p-115480025",
+     "name": "Cupshe Brilliant Idea Wide-Leg Short-Sleeve V-Neck Jumpsuit",
+     "store": "Macy's",
+     "category": "Jumpsuit",
+     "type": "eliza",
+     "fit": "The smocked waist stretches and pulls in under your bust, the V-neck gives your chest room, and it pulls on, so there are no buttons to gape.",
+     "price": null,
+     "priceDate": "Dec 3",
+     "image": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/38998198_fpx.tif?$filterlrg$&wid=327",
+     "shopmy": "https://go.shopmy.us/p-115480025",
+     "evidence": "none"
+    },
+    {
+     "id": "p-115479782",
+     "name": "Levi's Premium Seamed Wide-Leg Denim Jumpsuit",
+     "store": "Macy's",
+     "category": "Jumpsuit",
+     "type": "eliza",
+     "fit": "Adjustable straps let you set the fit at your bust. A very busty reviewer says the top fit with room to spare, and tightening the straps took care of the extra.",
+     "price": null,
+     "priceDate": "Dec 3",
+     "image": "https://slimages.macysassets.com/is/image/MCY/products/4/optimized/40006094_fpx.tif?$filterlrg$&wid=327",
+     "shopmy": "https://go.shopmy.us/p-115479782",
+     "evidence": "few"
+    }
+   ]
+  },
+  {
+   "name": "Boxy crops",
+   "picks": [
+    {
+     "id": "p-115491915",
+     "name": "Calvin Klein Jeans heritage logo cropped boxy t-shirt",
+     "store": "ASOS",
+     "category": "Boxy tee",
+     "type": "eliza",
+     "fit": "A relaxed, boxy cut with dropped shoulders, so there’s room through your bust and the body hangs loose. Cropped length, so check the size chart for how long it runs.",
+     "price": null,
+     "priceDate": "Dec 3",
+     "image": "https://images.asos-media.com/products/calvin-klein-jeans-heritage-logo-cropped-boxy-t-shirt-in-green/210098002-1-enchantedf",
+     "shopmy": "https://go.shopmy.us/p-115491915",
+     "evidence": "none"
+    },
+    {
+     "id": "p-115491716",
+     "name": "ASOS DESIGN boxy cropped t-shirt",
+     "store": "ASOS",
+     "category": "Boxy tee",
+     "type": "eliza",
+     "fit": "Soft, stretchy cotton jersey in a boxy fit with plenty of room through the chest. A bigger-busted reviewer says it came up even roomier than they expected.",
+     "price": null,
+     "priceDate": "Dec 3",
+     "image": "https://images.asos-media.com/products/asos-design-boxy-cropped-t-shirt-in-white/208291594-1-white",
+     "shopmy": "https://go.shopmy.us/p-115491716",
+     "evidence": "few"
+    },
+    {
+     "id": "p-115491567",
+     "name": "ASOS DESIGN long sleeve boxy cropped t-shirt",
+     "store": "ASOS",
+     "category": "Boxy tee",
+     "type": "eliza",
+     "fit": "Stretchy jersey with dropped shoulders and a relaxed, boxy body that leaves room for your bust, and long sleeves make it a crop you can wear into winter.",
+     "price": null,
+     "priceDate": "Dec 3",
+     "image": "https://images.asos-media.com/products/asos-design-long-sleeve-boxy-cropped-t-shirt-in-green-stripe/210854137-1-pinkkhaki",
+     "shopmy": "https://go.shopmy.us/p-115491567",
+     "evidence": "none"
+    },
+    {
+     "id": "p-115491386",
+     "name": "Cotton On LCN Music Off Shoulder Boxy Graphic Tee",
+     "store": "Nordstrom",
+     "category": "Boxy tee",
+     "type": "eliza",
+     "fit": "Oversized and boxy, with a slightly longer length than a classic crop, so your bust gets room and the hem has length to spare.",
+     "price": null,
+     "priceDate": "Dec 3",
+     "image": "https://n.nordstrommedia.com/it/5e8ee80a-10fb-4faf-83f5-c8a60c85b80f.jpeg",
+     "shopmy": "https://go.shopmy.us/p-115491386",
+     "evidence": "none"
+    },
+    {
+     "id": "p-115491048",
+     "name": "Free Fly Heavyweight Cotton Crop T-Shirt",
+     "store": "Nordstrom",
+     "category": "Boxy tee",
+     "type": "eliza",
+     "fit": "Thick, heavyweight cotton in a boxy crop, with dropped shoulders that give your bust room and elbow-length sleeves.",
+     "price": null,
+     "priceDate": "Dec 3",
+     "image": "https://n.nordstrommedia.com/it/7578396b-a228-4817-ace6-dd4cfd659321.jpeg",
+     "shopmy": "https://go.shopmy.us/p-115491048",
+     "evidence": "none"
+    },
+    {
+     "id": "p-115490719",
+     "name": "rag & bone Kelly Stripe Boxy T-Shirt",
+     "store": "Nordstrom",
+     "category": "Boxy tee",
+     "type": "eliza",
+     "fit": "It’s 21½\" long in a small, and the dropped shoulders give the boxy body extra room across your bust.",
+     "price": null,
+     "priceDate": "Dec 3",
+     "image": "https://n.nordstrommedia.com/it/b874e3a0-0dad-48a3-bb9a-b78a8d0eec74.jpeg",
+     "shopmy": "https://go.shopmy.us/p-115490719",
+     "evidence": "none"
+    },
+    {
+     "id": "p-115490207",
+     "name": "Richer Poorer The Relaxed Crop Tee",
+     "store": "Nordstrom",
+     "category": "Boxy tee",
+     "type": "eliza",
+     "fit": "Their top-selling crop: a relaxed, beefy cotton tee with dropped shoulders for room across your bust.",
+     "price": null,
+     "priceDate": "Dec 3",
+     "image": "https://n.nordstrommedia.com/it/44ddcaa6-47b6-47ff-a8d4-dc4e09600175.jpeg",
+     "shopmy": "https://go.shopmy.us/p-115490207",
+     "evidence": "none"
+    }
+   ]
+  },
+  {
+   "name": "Basics",
+   "picks": [
+    {
+     "id": "basics-marvell-lane",
+     "type": "brand",
+     "name": "Marvell Lane",
+     "fit": "Their tops are sized by your bra size, so there’s room for your bust without the rest turning into a tent. The busty basics are everyday tees and tanks made for a fuller bust from the start.",
+     "photos": [
+      "https://marvell-lane.com/cdn/shop/files/RUBYRAGLANCAMP.png?v=1778042126",
+      "https://marvell-lane.com/cdn/shop/files/SCOOPTCAMPAIGN.png?v=1775690574"
+     ],
+     "photoAlt": "A Marvell Lane top",
+     "cups": "26–38, D–M",
+     "sale": "",
+     "saleDate": "",
+     "recommendedBy": "",
+     "button": "Shop Marvell Lane busty basics",
+     "url": "https://marvell-lane.com/collections/busty-basics-tops"
+    },
+    {
+     "id": "basics-perfectdd",
+     "type": "brand",
+     "name": "PerfectDD",
+     "fit": "PerfectDD makes tees and bodysuits cut for a bigger bust, with extra room in the chest so they don’t pull across you.",
+     "photos": [
+      "https://perfectdd.com/cdn/shop/files/SuzBodysuitTish_2048x2048.png?v=1740715686",
+      "https://perfectdd.com/cdn/shop/files/Perfect_Rolled_Sleeve_Tee_Heather_Grey_Ana_2048x2048.png?v=1779850868"
+     ],
+     "photoAlt": "A PerfectDD top",
+     "cups": "28–40, A–M",
+     "sale": "",
+     "saleDate": "",
+     "recommendedBy": "",
+     "button": "Shop PerfectDD tees",
+     "url": "https://perfectdd.com/collections/d-cup-favorite-t-shirts"
+    },
+    {
+     "id": "p-115502843",
+     "name": "Bra-Free 90s Cami",
+     "store": "Abercrombie & Fitch",
+     "category": "Cami",
+     "type": "eliza",
+     "fit": "Stretchy seamless cotton with adjustable straps and removable pads, 21\" long in a small. A 36J reviewer says it gives them enough support to skip a bra.",
+     "price": null,
+     "priceDate": "Dec 3",
+     "image": "https://img.abercrombie.com/is/image/anf/KIC_139-5657-00383-100_prod1?policy=product-medium&wid=350&hei=438",
+     "shopmy": "https://go.shopmy.us/p-115502843",
+     "evidence": "few"
+    },
+    {
+     "id": "p-115502520",
+     "name": "Everyday Tee",
+     "store": "Abercrombie & Fitch",
+     "category": "Tee",
+     "type": "eliza",
+     "fit": "An easy fit in 100% cotton, 24\" long in a small, so it has length to cover your bust and still tuck in.",
+     "price": null,
+     "priceDate": "Dec 3",
+     "image": "https://img.abercrombie.com/is/image/anf/KIC_139-6475-00425-100_prod1?policy=product-medium&wid=350&hei=438",
+     "shopmy": "https://go.shopmy.us/p-115502520",
+     "evidence": "none"
+    },
+    {
+     "id": "p-115502470",
+     "name": "Seamless Fabric Baby Tee",
+     "store": "Abercrombie & Fitch",
+     "category": "Tee",
+     "type": "eliza",
+     "fit": "Stretchy seamless cotton, 19\" long in a small. A reviewer with a large chest says it’s flattering where baby tees usually feel too tight, and a 36DDD reviewer liked the fit after sizing up.",
+     "price": null,
+     "priceDate": "Dec 3",
+     "image": "https://img.abercrombie.com/is/image/anf/KIC_139-3193-1256-112_prod1?policy=product-medium&wid=350&hei=438",
+     "shopmy": "https://go.shopmy.us/p-115502470",
+     "evidence": "few"
+    },
+    {
+     "id": "p-115502414",
+     "name": "Snug Crop Ribbed T-Shirt",
+     "store": "Old Navy",
+     "category": "Tee",
+     "type": "eliza",
+     "fit": "A stretchy rib that hugs your shape and is cut to hit at the waist, and it comes in tall if you want more length.",
+     "price": null,
+     "priceDate": "Dec 3",
+     "image": "https://oldnavy.gap.com/webcontent/0053/793/475/cn53793475.jpg",
+     "shopmy": "https://go.shopmy.us/p-115502414",
+     "evidence": "few"
+    },
+    {
+     "id": "basics-tips",
+     "type": "tips",
+     "name": "How to find basics that work",
+     "tips": [
+      "Go for a scoop or V-neck. It gives your bust room and breaks up all that fabric across your chest.",
+      "Look for stretch. A bit of spandex or elastane lets the fabric move with you instead of pulling.",
+      "Pick thicker fabric, like heavier cotton or a double-layer rib, so it isn’t see-through over your bust.",
+      "Check the stated body length. Your bust uses some of it up, so go a little longer than you think.",
+      "On tanks, wide straps cover your bra straps and feel more secure.",
+      "Skip thin, high crew necks. They pull tight across your chest."
+     ]
+    }
+   ]
   },
   {
    "name": "Bras",

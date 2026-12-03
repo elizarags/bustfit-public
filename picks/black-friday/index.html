@@ -64,6 +64,9 @@ h3 { font:600 18px/1.2 'Bricolage Grotesque',sans-serif; margin:0; overflow-wrap
 .styles .photo .fallback { padding:6px; font-size:13px; }
 .sale span { color:var(--muted); font-size:12px; }
 .shop { display:flex; flex-direction:column; gap:4px; }
+.lead { font:700 20px/1.25 'Bricolage Grotesque',sans-serif; margin:12px 0 22px; padding-top:28px; border-top:1px solid var(--line); max-width:32em; }
+.card.tcard { flex-direction:column; background:var(--soft); }
+.tcard ul { margin:0; padding-left:20px; display:flex; flex-direction:column; gap:7px; font-size:14px; }
 footer { margin-top:48px; padding:28px 0 40px; background:var(--soft); }
 footer h2 { font-size:24px; margin-bottom:6px; }
 footer p { margin:0 0 14px; max-width:40em; }
@@ -76,7 +79,7 @@ footer p { margin:0 0 14px; max-width:40em; }
   .card .meta { grid-area:meta; }
   .text { grid-area:text; margin-top:6px; }
   .foot { grid-area:foot; }
-  .card.bcard { display:flex; padding:0; }
+  .card.bcard, .card.tcard { display:flex; padding:0; }
 }
 </style>
 </head>
@@ -102,6 +105,7 @@ footer p { margin:0 0 14px; max-width:40em; }
   function card(p, store) {
     if (p.type === 'brand') return brandCard(p, store);
     if (p.type === 'bra') return braCard(p, store);
+    if (p.type === 'tips') return tipsCard(p, store);
     var c = el('article', 'card'), link = p.shopmy, shop = p.store || store;
     c.dataset.store = store; c.dataset.product = p.name; c.dataset.type = p.type;
     var side = el('div', 'side'), pic = el('div', 'pic'), shown = null;
@@ -152,7 +156,7 @@ footer p { margin:0 0 14px; max-width:40em; }
       var row = el('div', 'styles'), cap = el('p', 'shown', 'A few of their styles'), left = photos.length;
       photos.forEach(function (src) {
         var ph = el('span', 'photo'), fb = el('span', 'fallback'); fb.appendChild(el('small', null, p.name)); ph.appendChild(fb);
-        var img = document.createElement('img'); img.alt = 'A ' + p.name + ' swimsuit'; img.loading = 'lazy';
+        var img = document.createElement('img'); img.alt = p.photoAlt || 'A ' + p.name + ' swimsuit'; img.loading = 'lazy';
         img.referrerPolicy = 'no-referrer'; img.setAttribute('referrerpolicy', 'no-referrer');
         img.addEventListener('error', function () { img.remove(); ph.dataset.imgFailed = '1'; if (!--left) { row.remove(); cap.remove(); } }, { once: true });
         img.src = src; ph.appendChild(img); row.appendChild(ph);
@@ -171,8 +175,16 @@ footer p { margin:0 0 14px; max-width:40em; }
       });
       b.appendChild(r);
     }
-    var f = el('div', 'foot'), a = el('a', 'btn', 'Shop ' + p.name + (/swim$/i.test(p.name) ? '' : ' swim')); a.href = p.url; a.target = '_blank'; a.rel = 'noopener';
+    var f = el('div', 'foot'), a = el('a', 'btn', p.button || 'Shop ' + p.name + (/swim$/i.test(p.name) ? '' : ' swim')); a.href = p.url; a.target = '_blank'; a.rel = 'noopener';
     f.appendChild(a); b.appendChild(f); c.appendChild(b); return c;
+  }
+  // A tips card (Basics): a heading and a short list. No link, no score.
+  function tipsCard(p, store) {
+    var c = el('article', 'card tcard'), b = el('div', 'bbody'), ul = el('ul');
+    c.dataset.store = store; c.dataset.product = p.name; c.dataset.type = p.type;
+    b.appendChild(el('h3', null, p.name));
+    (p.tips || []).forEach(function (t) { if (t) ul.appendChild(el('li', null, t)); });
+    b.appendChild(ul); c.appendChild(b); return c;
   }
   // A bra card (Bras): one bra, up to 3 shops, each with an optional sale line. No score, no review range.
   function braCard(p, store) {
@@ -212,7 +224,9 @@ footer p { margin:0 0 14px; max-width:40em; }
   document.getElementById('updated').textContent = upd;
   var main = document.getElementById('stores'), nav = document.getElementById('nav');
   D.stores.filter(function (s) { return s.picks.length && (!s.showFrom || due(s.showFrom)); }).forEach(function (s) {
-    var id = slug(s.name), sec = el('section'); sec.id = id; sec.appendChild(el('h2', null, s.name));
+    var id = slug(s.name), sec = el('section'); sec.id = id;
+    if (s.lead) sec.appendChild(el('p', 'lead', s.lead));
+    sec.appendChild(el('h2', null, s.name));
     if (s.note) sec.appendChild(el('p', 'section-note', s.note));
     var g = el('div', 'grid'); s.picks.forEach(function (p) { g.appendChild(card(p, s.name)); }); sec.appendChild(g);
     if (s.more) { var m = el('a', 'more', s.moreText || 'See more ' + s.name + ' picks'); m.href = s.more; m.target = '_blank'; m.rel = 'noopener sponsored'; sec.appendChild(m); }
