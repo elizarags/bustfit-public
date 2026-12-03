@@ -15,6 +15,7 @@
 // lead: an optional line shown above a section's heading (the "You asked for it" intro above Jumpsuits).
 // Brand cards may also carry button (the button's text) and photoAlt (alt text for the style photos).
 // type 'tips' (Basics): name is the card's heading, tips is a list of short lines. No link, no score.
+// evergreenFrom: from this moment the page drops its Black Friday wording (title, the sale-price and Cyber Monday lines) and hides every Sale line. Checked when the page loads.
 window.BF_PICKS = {
  "updated": "December 3, 2026",
  "stores": [
@@ -1689,5 +1690,9 @@ window.BF_PICKS = {
     }
    ]
   }
- ]
+ ],
+ "evergreenFrom": {
+  "at": "2026-12-05T05:00:00Z",
+  "title": "bustfit picks: clothes that fit a fuller bust"
+ }
 };

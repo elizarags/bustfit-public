@@ -89,7 +89,7 @@ footer p { margin:0 0 14px; max-width:40em; }
   <h1>Black Friday picks that fit a fuller bust</h1>
   <p class="intro">I got tired of buying things that fit everywhere except my chest. Some of these have fuller-bust reviewers backing them up. The rest are my own picks based on how they’re made, and those cards say so.</p>
   <p class="disclosure">Some links are affiliate links; I may earn a commission. Picks are chosen for fit only.</p>
-  <p class="meta"><strong>Sale prices change daily — check the store for today's price.</strong> Last updated <span id="updated"></span>. More stores added daily through Cyber Monday.</p>
+  <p class="meta"><strong class="bf-only">Sale prices change daily — check the store for today's price.</strong> Last updated <span id="updated"></span>.<span class="bf-only"> More stores added daily through Cyber Monday.</span></p>
 </header>
 <nav aria-label="Stores"><div class="wrap" id="nav"></div></nav>
 <main class="wrap" id="stores"></main>
@@ -140,7 +140,7 @@ footer p { margin:0 0 14px; max-width:40em; }
     if (p.price) { pr.textContent = p.price + ' '; pr.appendChild(el('span', null, 'as of ' + p.priceDate)); }
     else pr.textContent = 'See price at store';
     f.appendChild(pr);
-    if (p.sale) f.insertBefore(saleLine(p), pr);
+    if (p.sale && !evergreen) f.insertBefore(saleLine(p), pr);
     var a = el('a', 'btn', 'Shop at ' + shop); a.href = link; a.target = '_blank'; a.rel = 'noopener sponsored'; f.appendChild(a);
     b.appendChild(f); c.appendChild(b); return c;
   }
@@ -165,7 +165,7 @@ footer p { margin:0 0 14px; max-width:40em; }
     }
     if (p.fit) b.appendChild(labelled(null, 'Why this works', p.fit));
     if (p.cups) b.appendChild(labelled(null, 'Cup sizes', p.cups));
-    if (p.sale) b.appendChild(saleLine(p));
+    if (p.sale && !evergreen) b.appendChild(saleLine(p));
     var handles = String(p.recommendedBy || '').split(/[\s,]+/).map(function (h) { return h.replace(/^@/, ''); }).filter(function (h) { return /^[A-Za-z0-9._]{1,30}$/.test(h); });
     if (handles.length) {
       var r = el('p'); r.appendChild(el('strong', null, 'Recommended by: '));
@@ -211,7 +211,7 @@ footer p { margin:0 0 14px; max-width:40em; }
     var f = el('div', 'foot');
     shops.forEach(function (x) {
       var w = el('div', 'shop');
-      if (x.sale) w.appendChild(labelled('sale', 'Sale', x.sale));
+      if (x.sale && !evergreen) w.appendChild(labelled('sale', 'Sale', x.sale));
       var a = el('a', 'btn', 'Shop at ' + x.store); a.href = x.url; a.target = '_blank'; a.rel = sponsored(x.url); a.dataset.store = x.store;
       w.appendChild(a); f.appendChild(w);
     });
@@ -220,6 +220,13 @@ footer p { margin:0 0 14px; max-width:40em; }
   // Scheduled changes, checked once when the page loads.
   var now = Date.now();
   function due(at) { var t = Date.parse(at); return !isNaN(t) && now >= t; }
+  // Evergreen switch: the Black Friday title and lines go, and Sale lines are hidden.
+  var evergreen = !!(D.evergreenFrom && due(D.evergreenFrom.at));
+  if (evergreen) {
+    document.title = D.evergreenFrom.title;
+    document.querySelector('h1').textContent = D.evergreenFrom.title;
+    [].forEach.call(document.querySelectorAll('.bf-only'), function (e) { e.remove(); });
+  }
   var upd = D.updatedFrom && due(D.updatedFrom.at) ? D.updatedFrom.text : D.updated;
   document.getElementById('updated').textContent = upd;
   var main = document.getElementById('stores'), nav = document.getElementById('nav');
