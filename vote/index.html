@@ -152,7 +152,7 @@ footer p { margin:0 0 8px; }
       b.setAttribute('aria-pressed', on ? 'true' : 'false');
       b.setAttribute('aria-label', (on ? 'remove your vote for ' : 'vote for ') + s.name + ', ' + s.votes + (s.votes === 1 ? ' vote' : ' votes'));
       b.innerHTML = ARROW; b.appendChild(document.createTextNode(String(s.votes)));
-      b.addEventListener('click', function () { send(s.name, on, b); });
+      b.addEventListener('click', function () { send({ key: s.key }, on, b); });
       li.appendChild(b);
       if (s.key === flashKey) li.classList.add('flash');
       listEl.appendChild(li);
@@ -168,11 +168,14 @@ footer p { margin:0 0 8px; }
     'unavailable': 'that store can’t take votes.',
   };
 
-  function send(text, undo, btn) {
+  // target is { key } for a store already listed (button, autocomplete pick, exact name),
+  // or { text } for a store someone types that isn't listed yet. Only typed text goes
+  // through the server's new-store name rules, so a listed store with any name can be voted for.
+  function send(target, undo, btn) {
     if (btn) btn.disabled = true; go.disabled = true;
     return fetch(API + '/vote', {
       method: 'POST', headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ store: text, voterId: voterId(), source: 'page', undo: !!undo }),
+      body: JSON.stringify(Object.assign(target.key ? { storeKey: target.key } : { store: target.text }, { voterId: voterId(), source: 'page', undo: !!undo })),
     }).then(function (r) { return r.json().catch(function () { return {}; }).then(function (b) { return { ok: r.ok, b: b }; }); })
       .then(function (res) {
         var b = res.b;
@@ -201,8 +204,8 @@ footer p { margin:0 0 8px; }
     if (o.kind === 'store') {
       q.value = '';
       if (voted.has(o.store.key)) { say('you’ve already voted for ' + o.store.name + '.'); highlight(o.store.key); return; }
-      send(o.store.name, false);
-    } else { send(o.text, false).then(function (ok) { if (ok) { q.value = ''; closeSuggest(); } }); }
+      send({ key: o.store.key }, false);
+    } else { send({ text: o.text }, false).then(function (ok) { if (ok) { q.value = ''; closeSuggest(); } }); }
   }
   function highlight(key) {
     var li = listEl.querySelector('[data-key="' + key + '"]');
@@ -253,7 +256,7 @@ footer p { margin:0 0 8px; }
     var hit = matches(stores, qs, true)[0];
     closeSuggest();
     if (hit && voted.has(hit.key)) { say('you’ve already voted for ' + hit.name + '.'); highlight(hit.key); q.value = ''; return; }
-    send(hit ? hit.name : text, false).then(function (ok) { if (ok) { q.value = ''; closeSuggest(); } });
+    send(hit ? { key: hit.key } : { text: text }, false).then(function (ok) { if (ok) { q.value = ''; closeSuggest(); } });
   });
 
   fetch(API + '/list', { cache: 'no-store' }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
