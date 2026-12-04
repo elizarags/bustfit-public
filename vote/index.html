@@ -92,7 +92,7 @@ footer p { margin:0 0 8px; }
   var LOCAL = location.hostname === 'localhost' || location.hostname === '127.0.0.1';
   var API = LOCAL ? '/api/store-votes' : 'https://bustfit-api.vercel.app/api/store-votes';
 
-  var stores = [], supported = [];
+  var stores = [], supported = [], unlisted = [];
   var listEl = document.getElementById('list'), q = document.getElementById('q');
   var sugEl = document.getElementById('suggest'), statusEl = document.getElementById('status');
   var form = document.getElementById('add'), go = document.getElementById('go');
@@ -132,6 +132,14 @@ footer p { margin:0 0 8px; }
     return list.filter(function (s) {
       return keysOf(s).some(function (k) { return exactOnly ? k === qs : k.indexOf(qs) === 0 || (qs.length >= 3 && k.indexOf(qs) >= 0); });
     });
+  }
+
+  // A store taken off the list whose name the typed text is, or starts with
+  // ("bravissimo", "bravissimo.com", "bravissimo uk"). Same rule as the server.
+  function offList(qs) {
+    return unlisted.filter(function (s) {
+      return keysOf(s).some(function (k) { return k === qs || (k.length >= 5 && qs.indexOf(k) === 0); });
+    })[0];
   }
 
   function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
@@ -179,6 +187,8 @@ footer p { margin:0 0 8px; }
     }).then(function (r) { return r.json().catch(function () { return {}; }).then(function (b) { return { ok: r.ok, b: b }; }); })
       .then(function (res) {
         var b = res.b;
+        // A store taken off the list (e.g. Bravissimo) answers with its own note: shown as a plain message, not an error.
+        if (b.error === 'unavailable' && b.note) { say(b.note + '.'); return true; }
         if (!res.ok || !b.ok) { say(ERRORS[b.error] || 'couldn’t send that just now. please try again.', true); return false; }
         var s = b.store;
         if (s.status === 'supported') { say('good news: bustfit already works on ' + s.name + '.'); return true; }
@@ -217,9 +227,13 @@ footer p { margin:0 0 8px; }
     if (!qs) { closeSuggest(); return; }
     var sup = matches(supported, qs, false).slice(0, 2);
     sup.forEach(function (s) { options.push({ kind: 'info', label: 'bustfit already works on ' + s.name, hint: '' }); });
+    // Stores taken off the list say why, and are never offered as "add".
+    var off = matches(unlisted, qs, false).slice(0, 2), longer = offList(qs);
+    if (longer && off.indexOf(longer) < 0) off.push(longer);   // "bravissimo uk"
+    off.forEach(function (s) { options.push({ kind: 'info', label: s.note, hint: '' }); });
     var found = matches(stores, qs, false).slice(0, 6);
     found.forEach(function (s) { options.push({ kind: 'store', store: s, label: s.name, hint: (voted.has(s.key) ? 'voted · ' : '') + s.votes + (s.votes === 1 ? ' vote' : ' votes') }); });
-    var exact = matches(stores, qs, true).length || matches(supported, qs, true).length;
+    var exact = matches(stores, qs, true).length || matches(supported, qs, true).length || offList(qs);
     if (!exact && text.length >= 2) options.push({ kind: 'add', text: text, label: 'add “' + text + '”', hint: 'new store' });
     if (!options.length) { closeSuggest(); return; }
     options.forEach(function (o, i) {
@@ -253,6 +267,8 @@ footer p { margin:0 0 8px; }
     var qs = querySlug(text);
     var sup = matches(supported, qs, true)[0];
     if (sup) { closeSuggest(); say('good news: bustfit already works on ' + sup.name + '.'); return; }
+    var gone = offList(qs);
+    if (gone) { closeSuggest(); say(gone.note + '.'); return; }
     var hit = matches(stores, qs, true)[0];
     closeSuggest();
     if (hit && voted.has(hit.key)) { say('you’ve already voted for ' + hit.name + '.'); highlight(hit.key); q.value = ''; return; }
@@ -261,7 +277,7 @@ footer p { margin:0 0 8px; }
 
   fetch(API + '/list', { cache: 'no-store' }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then(function (d) {
-      stores = d.stores || []; supported = d.supported || [];
+      stores = d.stores || []; supported = d.supported || []; unlisted = d.unlisted || [];
       // A vote remembered here for a store that now has none (removed or merged): forget it.
       stores.forEach(function (s) { if (s.votes === 0) voted.delete(s.key); });
       saveVoted(voted); render();
