@@ -175,7 +175,7 @@
     <div class="header">
       <div class="brand">bustfit</div>
       <h1>Privacy Policy</h1>
-      <p class="meta">Last updated: 27 November 2026 &nbsp;·&nbsp; Applies to the bustfit Chrome extension, bustfit's shopping picks pages, the bustfit email list, and automatic replies on bustfit's Instagram account</p>
+      <p class="meta">Last updated: 4 December 2026 &nbsp;·&nbsp; Applies to the bustfit Chrome extension, bustfit's shopping picks pages, the store vote page, the bustfit email list, and automatic replies on bustfit's Instagram account</p>
     </div>
 
     <!-- ── Plain-English summary ───────────────────────────── -->
@@ -413,9 +413,10 @@
       <li><strong>Request records.</strong> Our backend's record of each request for image analysis, review summaries, styling tips, brand information and feedback (Section 4: which feature, the anonymous device ID, the product image's address, whether it worked, and when) is deleted automatically 90 days after the request.</li>
       <li><strong>Optional usage sharing</strong> (Section 9) is kept by PostHog for 1 year.</li>
       <li><strong>Instagram comments and messages</strong> (Section 18) are deleted automatically 90 days after we receive them.</li>
-      <li><strong>IP addresses.</strong> For requests for image analysis, review summaries, styling tips, brand information, review searches (versions before 1.4.3 only), feedback from the panel, and the survey shown when you remove bustfit, our backend keeps the IP address only as a keyed one-way hash: the address is passed through the hash before anything is stored, and the address itself is never stored. The hash lets it count how many requests one address makes in a day (and, for image analysis, in ten minutes, to stop runaway loops) so it can apply usage limits. It can tell repeat requests apart but can't be turned back into your address. The hashes are deleted automatically after 30 days. Our hosting provider may also keep standard request logs, which include IP addresses, under its own retention policy.</li>
+      <li><strong>Store votes</strong> (Section 19) are kept as long as the vote page runs, without anything that identifies you; the hashed IP address stored with each vote is removed after 30 days.</li>
+      <li><strong>IP addresses.</strong> For requests for image analysis, review summaries, styling tips, brand information, review searches (versions before 1.4.3 only), feedback from the panel, the survey shown when you remove bustfit, and votes on the store vote page (Section 19), our backend keeps the IP address only as a keyed one-way hash: the address is passed through the hash before anything is stored, and the address itself is never stored. The hash lets it count how many requests one address makes in a day (and, for image analysis, in ten minutes, to stop runaway loops) so it can apply usage limits. It can tell repeat requests apart but can't be turned back into your address. The hashes are deleted automatically after 30 days. Our hosting provider may also keep standard request logs, which include IP addresses, under its own retention policy.</li>
     </ul>
-    <p>If you'd like something you sent removed sooner — a "Let us know" report or your feedback from the panel — contact us (Section 19) with the approximate date and the product or what you reported, and we'll do our best to locate and remove it. None of it is indexed by anything that identifies you, so locating a specific item depends on the details you can give us.</p>
+    <p>If you'd like something you sent removed sooner — a "Let us know" report or your feedback from the panel — contact us (Section 20) with the approximate date and the product or what you reported, and we'll do our best to locate and remove it. None of it is indexed by anything that identifies you, so locating a specific item depends on the details you can give us.</p>
 
     <!-- ── 13 ──────────────────────────────────────────────── -->
     <h2>14. Children's privacy</h2>
@@ -455,7 +456,7 @@
     <p>This section is about the email list you can join on our website. It is separate from the extension: the extension never asks for your email address, and nothing in the extension is linked to it.</p>
     <p>If you sign up, the email address you enter is stored by <a href="https://resend.com" target="_blank" rel="noopener">Resend</a>, the email delivery service we use to send you a welcome email and occasional updates about bustfit. Our own database keeps only Resend's internal reference for your signup, so that you are sent the welcome email once — not your address.</p>
     <p><strong>Link clicks.</strong> Links in emails from the list pass through a bustfit tracking address before taking you to the page, so we can see which links were clicked. Resend records each click against your email address, along with the time and the technical details your email app sends when it follows a link (such as your IP address and the type of device or app). We don't track whether emails are opened. We use click information only to see whether our emails are useful and which links people follow. It isn't combined with anything from the extension, and we don't sell it or use it for advertising.</p>
-    <p>You can leave the list at any time using the unsubscribe link in any email, or by contacting us (Section 19), and we'll remove your address from Resend if you ask.</p>
+    <p>You can leave the list at any time using the unsubscribe link in any email, or by contacting us (Section 20), and we'll remove your address from Resend if you ask.</p>
 
     <!-- ── 18 ──────────────────────────────────────────────── -->
     <h2>18. Instagram comments and automatic messages</h2>
@@ -473,7 +474,19 @@
     <p><strong>How long we keep it, and deleting it.</strong> Our copy of everything listed in this section is deleted automatically 90 days after we receive it. Zernio keeps its own copy as described in its privacy policy. You can ask us to delete your data sooner at any time, and we'll also ask Zernio to delete its copy: see our <a href="data-deletion.html">data deletion page</a> for how.</p>
 
     <!-- ── 19 ──────────────────────────────────────────────── -->
-    <h2>19. Contact</h2>
+    <h2 id="store-votes">19. Voting for the next store</h2>
+    <p>This section is about the <a href="https://elizarags.github.io/bustfit-public/vote/">store vote page</a>, where anyone can vote for the stores they'd like bustfit to work on next. It is separate from the extension: the page can't see anything bustfit stores on your device, and votes aren't linked to the extension's anonymous device ID.</p>
+    <p>When you vote, or add a store that isn't listed, the page sends bustfit's backend:</p>
+    <ul>
+      <li>The store's name or web address, as you picked or typed it</li>
+      <li>A random ID that the page makes for voting and keeps in your browser's local storage, so the same browser counts once per store and can take its vote back</li>
+    </ul>
+    <p>Our backend stores which store you voted for, that random ID, when you voted, and your IP address as a keyed one-way hash (Section 13). The hash is used only to limit how many votes and new stores can come from one address in a day, so the counts stay fair, and it's removed after 30 days. The page doesn't use cookies or analytics, and doesn't ask for your name, email or any account.</p>
+    <p><strong>What's public.</strong> The list of stores and each store's vote count are shown to everyone. A store you add appears for everyone straight away, under the name you typed, so please don't type anything personal. We may rename, merge or remove entries, for example duplicates or anything that isn't a store. Who voted for what is never shown.</p>
+    <p>To remove your vote, tap the store's vote button again in the same browser. If you've cleared your browser's storage and want a vote or a store you added removed, contact us (Section 20) with the store and roughly when, and we'll remove it.</p>
+
+    <!-- ── 20 ──────────────────────────────────────────────── -->
+    <h2>20. Contact</h2>
     <p>Questions about this privacy policy or how bustfit handles data? Get in touch:</p>
     <p><a href="mailto:hello@bustfit.com">hello@bustfit.com</a></p>
     <p>Or write to us at:<br />Bust Fit Labs LLC<br />4030 Wake Forest Road, Ste 349<br />Raleigh, NC 27609<br />US</p>
